@@ -1,0 +1,499 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C08CE669-10CD-4FB8-83BE-612A2AC57DB4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Employee_Management_System.My.MyApplication</StartupObject>
+    <RootNamespace>Employee_Management_System</RootNamespace>
+    <AssemblyName>Employee Management System</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Employee Management System.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Employee Management System.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>icons8_female_working_with_a_laptop.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DPFPCtlXWrapperNET, Version=1.6.1.0, Culture=neutral, PublicKeyToken=c0c98f712d5392a7, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\One Touch SDK\.NET\Bin\DPFPCtlXWrapperNET.dll</HintPath>
+    </Reference>
+    <Reference Include="DPFPDevNET, Version=1.6.1.0, Culture=neutral, PublicKeyToken=696774c42ee28c57, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\One Touch SDK\.NET\Bin\DPFPDevNET.dll</HintPath>
+    </Reference>
+    <Reference Include="DPFPEngNET, Version=1.6.1.0, Culture=neutral, PublicKeyToken=7fe76e7adf19964b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\One Touch SDK\.NET\Bin\DPFPEngNET.dll</HintPath>
+    </Reference>
+    <Reference Include="DPFPGuiNET, Version=1.6.1.0, Culture=neutral, PublicKeyToken=d4f4a0bd9c559145, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\One Touch SDK\.NET\Bin\DPFPGuiNET.dll</HintPath>
+    </Reference>
+    <Reference Include="DPFPShrNET, Version=1.6.1.0, Culture=neutral, PublicKeyToken=d902fe275a8d6cf2, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\One Touch SDK\.NET\Bin\DPFPShrNET.dll</HintPath>
+    </Reference>
+    <Reference Include="DPFPVerNET, Version=1.6.1.0, Culture=neutral, PublicKeyToken=4de0a9c4dcc83984, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\One Touch SDK\.NET\Bin\DPFPVerNET.dll</HintPath>
+    </Reference>
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="Guna.UI2">
+      <HintPath>..\..\..\Downloads\_Getintopc.com_Guna_UI_Framework_Ultimate_v2.0.0.1\Guna_UI_Framework_Ultimate_v2.0.0.1\Guna.UI-Framework-Lib-master\Guna.UI2 WinForms\.net 4.0\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Administrator.vb" />
+    <Compile Include="Attendance_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Attendance_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Control_FingerprintRegistration.Designer.vb">
+      <DependentUpon>Control_FingerprintRegistration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Control_FingerprintRegistration.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Control_Monthly_Attendance.Designer.vb">
+      <DependentUpon>Control_Monthly_Attendance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Control_Monthly_Attendance.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Control_VerifyFingerPrint.Designer.vb">
+      <DependentUpon>Control_VerifyFingerPrint.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Control_VerifyFingerPrint.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DataSet_Employee.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet_Employee.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet_Employee.vb">
+      <DependentUpon>DataSet_Employee.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Employee.vb" />
+    <Compile Include="FormController.vb" />
+    <Compile Include="Form_EditEarlyDuty_Overtime.Designer.vb">
+      <DependentUpon>Form_EditEarlyDuty_Overtime.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_EditEarlyDuty_Overtime.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_EditEmployeeInformation.Designer.vb">
+      <DependentUpon>Form_EditEmployeeInformation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_EditEmployeeInformation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Employee.Designer.vb">
+      <DependentUpon>Form_Employee.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Employee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Import_From_Excel.Designer.vb">
+      <DependentUpon>Form_Import_From_Excel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Import_From_Excel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ManageDepartment.Designer.vb">
+      <DependentUpon>Form_ManageDepartment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ManageDepartment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ManageReport.Designer.vb">
+      <DependentUpon>Form_ManageReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ManageReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_RegisterAdminAccount.Designer.vb">
+      <DependentUpon>Form_RegisterAdminAccount.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_RegisterAdminAccount.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_RegisterDepartment.Designer.vb">
+      <DependentUpon>Form_RegisterDepartment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_RegisterDepartment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_RegisterFingerPrint.Designer.vb">
+      <DependentUpon>Form_RegisterFingerPrint.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_RegisterFingerPrint.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_RegisterHolidayComputation.Designer.vb">
+      <DependentUpon>Form_RegisterHolidayComputation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_RegisterHolidayComputation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Main.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Main.Designer.vb">
+      <DependentUpon>Form_Main.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ManageHoliday.Designer.vb">
+      <DependentUpon>Form_ManageHoliday.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ManageHoliday.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ManageHolidayComputations.Designer.vb">
+      <DependentUpon>Form_ManageHolidayComputations.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ManageHolidayComputations.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ManagePayroll.Designer.vb">
+      <DependentUpon>Form_ManagePayroll.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ManagePayroll.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ManagePosition.Designer.vb">
+      <DependentUpon>Form_ManagePosition.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ManagePosition.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_RegisterEmployee.Designer.vb">
+      <DependentUpon>Form_RegisterEmployee.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_RegisterEmployee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_RegisterHoliday.Designer.vb">
+      <DependentUpon>Form_RegisterHoliday.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_RegisterHoliday.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_RegisterLiability.Designer.vb">
+      <DependentUpon>Form_RegisterLiability.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_RegisterLiability.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_RegisterOvertimeRequest.Designer.vb">
+      <DependentUpon>Form_RegisterOvertimeRequest.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_RegisterOvertimeRequest.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_RegisterPosition.Designer.vb">
+      <DependentUpon>Form_RegisterPosition.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_RegisterPosition.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_SecurityLogin.Designer.vb">
+      <DependentUpon>Form_SecurityLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_SecurityLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ViewAttendance.Designer.vb">
+      <DependentUpon>Form_ViewAttendance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ViewAttendance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ViewDashboard.Designer.vb">
+      <DependentUpon>Form_ViewDashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ViewDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ViewEmployeeInformation.Designer.vb">
+      <DependentUpon>Form_ViewEmployeeInformation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ViewEmployeeInformation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ViewRequestInbox.Designer.vb">
+      <DependentUpon>Form_ViewRequestInbox.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ViewRequestInbox.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ViewSystemLog.Designer.vb">
+      <DependentUpon>Form_ViewSystemLog.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ViewSystemLog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Payroll.vb" />
+    <Compile Include="PayRoll_Report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PayRoll_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PaySlip.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PaySlip.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Server.vb" />
+    <Compile Include="SQLControl.vb" />
+    <Compile Include="Branding.vb" />
+    <Compile Include="Form_ReportFilter.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SystemMessageBox.Designer.vb">
+      <DependentUpon>SystemMessageBox.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SystemMessageBox.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TimeMonitoring.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Attendance_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Attendance_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Control_FingerprintRegistration.resx">
+      <DependentUpon>Control_FingerprintRegistration.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Control_Monthly_Attendance.resx">
+      <DependentUpon>Control_Monthly_Attendance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Control_VerifyFingerPrint.resx">
+      <DependentUpon>Control_VerifyFingerPrint.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_EditEarlyDuty_Overtime.resx">
+      <DependentUpon>Form_EditEarlyDuty_Overtime.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_EditEmployeeInformation.resx">
+      <DependentUpon>Form_EditEmployeeInformation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Employee.resx">
+      <DependentUpon>Form_Employee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Import_From_Excel.resx">
+      <DependentUpon>Form_Import_From_Excel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Main.resx">
+      <DependentUpon>Form_Main.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ManageDepartment.resx">
+      <DependentUpon>Form_ManageDepartment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ManageHoliday.resx">
+      <DependentUpon>Form_ManageHoliday.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ManageHolidayComputations.resx">
+      <DependentUpon>Form_ManageHolidayComputations.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ManagePayroll.resx">
+      <DependentUpon>Form_ManagePayroll.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ManagePosition.resx">
+      <DependentUpon>Form_ManagePosition.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ManageReport.resx">
+      <DependentUpon>Form_ManageReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_RegisterAdminAccount.resx">
+      <DependentUpon>Form_RegisterAdminAccount.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_RegisterDepartment.resx">
+      <DependentUpon>Form_RegisterDepartment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_RegisterEmployee.resx">
+      <DependentUpon>Form_RegisterEmployee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_RegisterFingerPrint.resx">
+      <DependentUpon>Form_RegisterFingerPrint.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_RegisterHoliday.resx">
+      <DependentUpon>Form_RegisterHoliday.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_RegisterHolidayComputation.resx">
+      <DependentUpon>Form_RegisterHolidayComputation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_RegisterLiability.resx">
+      <DependentUpon>Form_RegisterLiability.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_RegisterOvertimeRequest.resx">
+      <DependentUpon>Form_RegisterOvertimeRequest.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_RegisterPosition.resx">
+      <DependentUpon>Form_RegisterPosition.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_SecurityLogin.resx">
+      <DependentUpon>Form_SecurityLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ViewAttendance.resx">
+      <DependentUpon>Form_ViewAttendance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ViewDashboard.resx">
+      <DependentUpon>Form_ViewDashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ViewEmployeeInformation.resx">
+      <DependentUpon>Form_ViewEmployeeInformation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ViewRequestInbox.resx">
+      <DependentUpon>Form_ViewRequestInbox.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ViewSystemLog.resx">
+      <DependentUpon>Form_ViewSystemLog.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PayRoll_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PayRoll_Report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PaySlip.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PaySlip.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SystemMessageBox.resx">
+      <DependentUpon>SystemMessageBox.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSet_Employee.xsc">
+      <DependentUpon>DataSet_Employee.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet_Employee.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet_Employee.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="DataSet_Employee.xss">
+      <DependentUpon>DataSet_Employee.xsd</DependentUpon>
+    </None>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="icons8_female_working_with_a_laptop.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

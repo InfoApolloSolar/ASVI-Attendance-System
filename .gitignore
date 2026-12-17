@@ -1,0 +1,6 @@
+raw/
+taps-log.csv
+bin/
+obj/
+*.suo
+.vs/

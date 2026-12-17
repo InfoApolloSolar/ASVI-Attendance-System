@@ -1,0 +1,1538 @@
+=== 1. TABLES AND COLUMNS ===
+TBL_ADMINISTRATOR_ACCOUNT|1|Employee_ID|varchar|100|0|0
+TBL_ADMINISTRATOR_ACCOUNT|2|Account_Type|varchar|100|0|0
+TBL_ADMINISTRATOR_ACCOUNT|3|Admin_Username|varchar|255|0|0
+TBL_ADMINISTRATOR_ACCOUNT|4|Admin_Password|varchar|255|0|0
+TBL_APPROVED_OVERTIME|1|Overtime_Date|datetime|8|0|0
+TBL_APPROVED_OVERTIME|2|Overtime_Hours|decimal|5|1|0
+TBL_APPROVED_OVERTIME|3|Early_Duty_Hours|decimal|5|1|0
+TBL_APPROVED_OVERTIME|4|Approved_By|varchar|100|0|0
+TBL_DEDUCTION_INFORMATION|1|Deduction_Name|varchar|100|0|0
+TBL_DEDUCTION_INFORMATION|2|Employer_Fee|money|8|1|0
+TBL_DEDUCTION_INFORMATION|3|Employee_Fee|money|8|1|0
+TBL_DEDUCTION_INFORMATION|4|Additional_Fee|money|8|1|0
+TBL_DEDUCTION_INFORMATION|5|Payment_Type|varchar|100|0|0
+TBL_DEPARTMENT|1|Department_Name|varchar|100|0|0
+TBL_DEPARTMENT|2|Department_Head|varchar|100|1|0
+TBL_EMPLOYEE_ATTENDANCE|1|Employee_ID|varchar|100|0|0
+TBL_EMPLOYEE_ATTENDANCE|2|Time_In_Date|datetime|8|0|0
+TBL_EMPLOYEE_ATTENDANCE|3|Time_Out_Date|datetime|8|1|0
+TBL_EMPLOYEE_ATTENDANCE|4|Day_Type|varchar|100|0|0
+TBL_EMPLOYEE_ATTENDANCE|5|Approved_Time_In|time|5|1|0
+TBL_EMPLOYEE_ATTENDANCE|6|Approved_Time_Out|time|5|1|0
+TBL_EMPLOYEE_AUTHENTICATION|1|Employee_ID|varchar|100|0|0
+TBL_EMPLOYEE_AUTHENTICATION|2|Fingerprint_Template|image|16|1|0
+TBL_EMPLOYEE_INFORMATION|1|Employee_ID|varchar|100|0|0
+TBL_EMPLOYEE_INFORMATION|2|Position|varchar|100|0|0
+TBL_EMPLOYEE_INFORMATION|3|Position_Status|varchar|100|0|0
+TBL_EMPLOYEE_INFORMATION|4|Department|varchar|100|0|0
+TBL_EMPLOYEE_INFORMATION|5|Date_Hired|date|3|1|0
+TBL_EMPLOYEE_INFORMATION|6|Lastname|varchar|100|0|0
+TBL_EMPLOYEE_INFORMATION|7|Firstname|varchar|100|0|0
+TBL_EMPLOYEE_INFORMATION|8|Middlename|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|9|NameExtension|varchar|10|1|0
+TBL_EMPLOYEE_INFORMATION|10|Gender|varchar|20|0|0
+TBL_EMPLOYEE_INFORMATION|11|Marital_Status|varchar|50|0|0
+TBL_EMPLOYEE_INFORMATION|12|Birthdate|date|3|1|0
+TBL_EMPLOYEE_INFORMATION|13|Birthplace|varchar|255|0|0
+TBL_EMPLOYEE_INFORMATION|14|Contact_No|varchar|20|1|0
+TBL_EMPLOYEE_INFORMATION|15|Email_Address|varchar|255|1|0
+TBL_EMPLOYEE_INFORMATION|16|House_No|varchar|50|1|0
+TBL_EMPLOYEE_INFORMATION|17|Street_Name|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|18|Barangay|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|19|Municipality|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|20|City_Province|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|21|SSS|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|22|PHILHEALTH|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|23|PAGIBIG|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|24|TIN|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|25|Employee_Image|image|16|1|0
+TBL_EMPLOYEE_INFORMATION|26|RFID_Code|varchar|255|1|0
+TBL_EMPLOYEE_INFORMATION|27|Employee_Status|varchar|50|1|0
+TBL_EMPLOYEE_INFORMATION|28|Deduct_Philhealth|varchar|3|1|0
+TBL_EMPLOYEE_INFORMATION|29|Deduct_SSS|varchar|3|1|0
+TBL_EMPLOYEE_INFORMATION|30|Deduct_PAGIBIG|varchar|3|1|0
+TBL_EMPLOYEE_INFORMATION|31|Deduct_TIN|varchar|3|1|0
+TBL_EMPLOYEE_INFORMATION|32|Contact_Person|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|34|Contact_Person_Relationship|varchar|100|1|0
+TBL_EMPLOYEE_INFORMATION|35|Contact_Person_Contact|varchar|20|1|0
+TBL_EMPLOYEE_LIABILITY|1|Employee_ID|varchar|100|0|0
+TBL_EMPLOYEE_LIABILITY|2|Liability_Date|datetime|8|0|0
+TBL_EMPLOYEE_LIABILITY|3|Liability_Type|varchar|255|0|0
+TBL_EMPLOYEE_LIABILITY|4|Liability_Amount|money|8|0|0
+TBL_HOLIDAY_COMPUTATION|1|Holiday_Type|varchar|100|0|0
+TBL_HOLIDAY_COMPUTATION|2|Additional_Pay|int|4|0|0
+TBL_HOLIDAY_COMPUTATION|3|Workday_Pay|int|4|0|0
+TBL_HOLIDAY_COMPUTATION|4|Overtime_Pay|int|4|0|0
+TBL_HOLIDAY_INFORMATION|1|Holiday_Type|varchar|100|0|0
+TBL_HOLIDAY_INFORMATION|2|Holiday_Name|varchar|100|0|0
+TBL_HOLIDAY_INFORMATION|3|Holiday_Date|datetime|8|0|0
+TBL_HOLIDAY_INFORMATION|4|Calendar_Year|varchar|100|0|0
+TBL_OVERTIME_REQUEST|1|Sender_ID|varchar|100|0|0
+TBL_OVERTIME_REQUEST|2|Receiver_ID|varchar|100|0|0
+TBL_OVERTIME_REQUEST|5|Approve_Time_In|time|5|0|0
+TBL_OVERTIME_REQUEST|6|Approve_Time_Out|time|5|0|0
+TBL_OVERTIME_REQUEST|7|Request_Description|text|16|1|0
+TBL_OVERTIME_REQUEST|8|Request_Status|varchar|100|0|0
+TBL_OVERTIME_REQUEST|10|Date_Attended|date|3|0|0
+TBL_OVERTIME_REQUEST|11|Employee_ID|varchar|255|0|0
+TBL_POSITION_INFORMATION|1|Position|varchar|100|0|0
+TBL_POSITION_INFORMATION|2|Salary_Type|varchar|100|0|0
+TBL_POSITION_INFORMATION|3|Salary_Rate|money|8|0|0
+TBL_SYSTEM_LOGS|1|Employee_ID|varchar|100|0|0
+TBL_SYSTEM_LOGS|2|LogDate|datetime|8|1|0
+TBL_SYSTEM_LOGS|3|ActivityLog|text|16|1|0
+=== 2. ROW COUNTS ===
+TBL_ADMINISTRATOR_ACCOUNT|5
+TBL_APPROVED_OVERTIME|0
+TBL_DEDUCTION_INFORMATION|4
+TBL_DEPARTMENT|3
+TBL_EMPLOYEE_ATTENDANCE|11698
+TBL_EMPLOYEE_AUTHENTICATION|125
+TBL_EMPLOYEE_INFORMATION|131
+TBL_EMPLOYEE_LIABILITY|30
+TBL_HOLIDAY_COMPUTATION|4
+TBL_HOLIDAY_INFORMATION|15
+TBL_OVERTIME_REQUEST|10
+TBL_POSITION_INFORMATION|27
+TBL_SYSTEM_LOGS|3501
+=== 3. PRIMARY KEYS AND UNIQUE KEYS ===
+TBL_DEDUCTION_INFORMATION|PK__TBL_DEDU__26FD84524CA06362|1|Deduction_Name
+TBL_DEPARTMENT|PK__TBL_DEPA__05A1CF3507F6335A|1|Department_Name
+TBL_EMPLOYEE_INFORMATION|PK__TBL_EMPL__781134817F60ED59|1|Employee_ID
+TBL_HOLIDAY_COMPUTATION|PK__TBL_HOLI__C137350F0DAF0CB0|1|Holiday_Type
+TBL_HOLIDAY_INFORMATION|UQ__TBL_HOLI__BCAD44C96FE99F9F|0|Holiday_Name
+TBL_POSITION_INFORMATION|PK__TBL_POSI__5A8B58B90425A276|1|Position
+=== 4. FOREIGN KEYS ===
+=== 5. STORED PROCEDURES, VIEWS, FUNCTIONS, TRIGGERS (full text) ===
+SQL_STORED_PROCEDURE|CHECK_ACOUNT|CREATE PROC CHECK_ACOUNT
+	@Admin_Username as varchar(255),
+	@Admin_Password as varchar(255)
+AS
+
+BEGIN
+	DECLARE @HasRecord AS INT
+
+	IF EXISTS(SELECT [Employee_ID] FROM TBL_ADMINISTRATOR_ACCOUNT WHERE Admin_Username = @Admin_Username AND Admin_Password=HASHBYTES('SHA1', @Admin_Password))
+
+	SET @HasRecord = 1
+
+	ELSE
+
+	SET @HasRecord = 0
+
+	SELECT @HasRecord AS HasRecord
+END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SQL_STORED_PROCEDURE|CHECK_FINGERPRINT|CREATE PROC [dbo].[CHECK_FINGERPRINT]
+	@Employee_ID AS varchar(100)
+AS
+
+BEGIN
+	DECLARE @HasRecord AS INT
+
+	IF EXISTS(SELECT TBL_EMPLOYEE_INFORMATION.Employee_ID FROM TBL_EMPLOYEE_INFORMATION INNER JOIN TBL_EMPLOYEE_AUTHENTICATION 
+	ON TBL_EMPLOYEE_INFORMATION.Employee_ID = TBL_EMPLOYEE_AUTHENTICATION.Employee_ID
+	WHERE TBL_EMPLOYEE_AUTHENTICATION.Employee_ID = @Employee_ID AND TBL_EMPLOYEE_INFORMATION.Employee_Status='ACTIVE')
+
+	SET @HasRecord = 1
+
+	ELSE
+
+	SET @HasRecord = 2
+
+	SELECT @HasRecord AS HasRecord
+END
+
+SQL_STORED_PROCEDURE|CHECK_TIMEIN|CREATE PROC [dbo].[CHECK_TIMEIN]
+	@Employee_ID AS varchar(100),
+	@Date AS DATE
+AS
+
+BEGIN
+	DECLARE @HasRecord AS INT
+
+	IF EXISTS(SELECT [Employee_ID] FROM TBL_EMPLOYEE_ATTENDANCE WHERE Employee_ID = @Employee_ID AND CONVERT(VARCHAR(10), Time_In_Date, 111)=@Date)
+
+	SET @HasRecord = 1
+
+	ELSE
+
+	SET @HasRecord = 0
+
+	SELECT @HasRecord AS HasRecord
+END
+SQL_STORED_PROCEDURE|COUNT_ALL_ACTIVE_EMPLOYEE|CREATE PROC COUNT_ALL_ACTIVE_EMPLOYEE
+
+AS
+
+BEGIN 
+	
+	SELECT COUNT(Employee_ID) AS Total_Active_Employee
+	FROM TBL_EMPLOYEE_INFORMATION
+	WHERE Employee_Status = 'ACTIVE';
+
+END
+SQL_STORED_PROCEDURE|COUNT_ALL_PENDING_OTREQUEST|
+CREATE PROC [dbo].[COUNT_ALL_PENDING_OTREQUEST]
+@Employee_ID as varchar(100)
+AS
+
+BEGIN 
+	
+	SELECT COUNT(Employee_ID) AS Total_Request
+	FROM TBL_OVERTIME_REQUEST
+	WHERE Request_Status = 'PENDING'
+	AND Receiver_ID = @Employee_ID;
+
+END
+SQL_STORED_PROCEDURE|COUNT_TOTAL_LATE_EMPLOYEE|CREATE PROC [dbo].[COUNT_TOTAL_LATE_EMPLOYEE]
+
+	@StartDate AS DATE,
+	@EndDate AS DATE
+
+AS
+
+BEGIN
+
+SELECT COUNT(Employee_ID) AS [Total_Late_Employee] 
+FROM TBL_EMPLOYEE_ATTENDANCE
+WHERE CONVERT(VARCHAR(5),Time_In_DatE,108) > Approved_Time_In AND CONVERT(VARCHAR(10), Time_In_Date, 111) BETWEEN @StartDate AND @EndDate;
+
+END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SQL_STORED_PROCEDURE|COUNT_TOTAL_PRESENT_EMPLOYEE|CREATE PROC [dbo].[COUNT_TOTAL_PRESENT_EMPLOYEE]
+
+	@StartDate AS DATE,
+	@EndDate AS DATE
+
+AS
+
+BEGIN
+
+SELECT COUNT(Employee_ID) AS [Total_Present_Employee] 
+FROM TBL_EMPLOYEE_ATTENDANCE
+WHERE CONVERT(VARCHAR(5),Time_In_Date,108) <= Approved_Time_In AND CONVERT(VARCHAR(5),Time_Out_Date,108) >= Approved_Time_Out AND CONVERT(VARCHAR(10), Time_In_Date, 111) BETWEEN @StartDate AND @EndDate;
+
+END
+SQL_STORED_PROCEDURE|COUNT_TOTAL_UNDERTIME_EMPLOYEE|
+CREATE PROC [dbo].[COUNT_TOTAL_UNDERTIME_MINUTES]
+
+	@StartDate AS DATE,
+	@EndDate AS DATE
+
+AS
+
+BEGIN
+
+SELECT COUNT(Employee_ID) AS [Total_UnderTime_Employee] 
+FROM TBL_EMPLOYEE_ATTENDANCE
+WHERE CONVERT(VARCHAR(5),Time_Out_Date,108) < Approved_Time_Out AND CONVERT(VARCHAR(10), Time_Out_Date, 111) BETWEEN @StartDate AND @EndDate
+
+END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SQL_STORED_PROCEDURE|COUNT_TOTAL_WORKING_DAYS|CREATE PROC [dbo].[COUNT_TOTAL_WORKING_DAYS]
+	@StartDate AS DATE,
+	@EndDate AS DATE
+AS
+
+BEGIN
+	SELECT
+   (DATEDIFF(dd, @StartDate, @EndDate) + 1)
+  -(DATEDIFF(wk, @StartDate, @EndDate) * 2)
+  -(CASE WHEN DATENAME(dw, @StartDate) = 'Sunday' THEN 1 ELSE 0 END)
+  -(CASE WHEN DATENAME(dw, @EndDate) = 'Saturday' THEN 1 ELSE 0 END)
+  AS [Total_Work_Days]
+END
+SQL_STORED_PROCEDURE|REGISTER_ACOUNT|CREATE PROC REGISTER_ACOUNT
+	@Employee_ID as varchar(100),
+	@Account_Type as varchar(100),
+	@Admin_Username as varchar(255),
+	@Admin_Password as varchar(255)
+AS
+
+BEGIN
+	INSERT INTO [dbo].[TBL_ADMINISTRATOR_ACCOUNT]
+           ([Employee_ID]
+           ,[Account_Type]
+           ,[Admin_Username]
+           ,[Admin_Password])
+     VALUES
+           (@Employee_ID
+           ,@Account_Type
+           ,@Admin_Username
+           ,HASHBYTES('SHA1', @Admin_Password))
+END
+SQL_STORED_PROCEDURE|REGISTER_DEDUCTION_INFORMATION|CREATE PROC REGISTER_DEDUCTION_INFORMATION
+	
+	@Deduction_Name AS varchar(100),
+    @Employer_Fee AS money,
+    @Employee_Fee AS money,
+    @Additional_Fee AS money,
+    @Payment_Type AS varchar(100)
+
+AS
+
+BEGIN
+
+INSERT INTO [dbo].[TBL_DEDUCTION_INFORMATION]
+           ([Deduction_Name]
+           ,[Employer_Fee]
+           ,[Employee_Fee]
+           ,[Additional_Fee]
+           ,[Payment_Type])
+     VALUES
+           (@Deduction_Name,
+			@Employer_Fee,
+			@Employee_Fee,
+			@Additional_Fee,
+			@Payment_Type)
+END
+SQL_STORED_PROCEDURE|REGISTER_DEPARTMENT|CREATE PROC [dbo].[REGISTER_DEPARTMENT]
+	@DepartmentName as varchar(100),
+	@DepartmentHead as varchar(100)
+AS
+
+BEGIN
+	INSERT INTO TBL_DEPARTMENT(Department_Name, Department_Head )
+	VALUES (@DepartmentName, @DepartmentHead);
+END
+SQL_STORED_PROCEDURE|REGISTER_EMPLOYEE|CREATE PROC [dbo].[REGISTER_EMPLOYEE]
+	@Employee_ID AS varchar(100),
+	@Position AS varchar(100),
+	@Position_Status AS varchar(100),
+	@Department AS varchar(100),
+	@Date_Hired AS datetime,
+	@Lastname AS varchar(100),
+	@Firstname AS varchar(100),
+	@Middlename AS varchar(100),
+	@NameExtension AS varchar(10),
+	@Gender AS varchar(20),
+	@Marital_Status AS varchar(50),
+	@Birthdate AS  datetime,
+	@Birthplace AS varchar(255),
+	@Contact_No AS varchar(20),
+	@Email_Address AS varchar(255),
+	@House_No AS varchar(50),
+	@Street_Name AS varchar(100),
+	@Barangay AS varchar(100),
+	@Municipality AS varchar(100),
+	@City_Province AS varchar(100),
+	@SSS AS varchar(100),
+	@PHILHEALTH AS varchar(100),
+	@PAGIBIG AS varchar(100),
+	@TIN AS varchar(100),
+	@Employee_Image AS image,
+	@RFID_Code AS varchar(255),
+	@Employee_Status AS varchar(50),
+	@Deduct_PHILHEALTH AS varchar(3),
+	@Deduct_SSS AS varchar(3),
+	@Deduct_PAGIBIG AS varchar(3),
+	@Deduct_TIN AS varchar(3),
+	@Contact_Person AS VARCHAR(100),
+	@Contact_Person_Contact AS VARCHAR(50),
+	@Contact_Person_Relationship AS VARCHAR(100)
+
+AS
+
+BEGIN
+INSERT INTO [dbo].[TBL_EMPLOYEE_INFORMATION]
+           ([Employee_ID]
+           ,[Position]
+           ,[Position_Status]
+           ,[Department]
+           ,[Date_Hired]
+           ,[Lastname]
+           ,[Firstname]
+           ,[Middlename]
+           ,[NameExtension]
+           ,[Gender]
+           ,[Marital_Status]
+           ,[Birthdate]
+           ,[Birthplace]
+           ,[Contact_No]
+           ,[Email_Address]
+           ,[House_No]
+           ,[Street_Name]
+           ,[Barangay]
+           ,[Municipality]
+           ,[City_Province]
+           ,[SSS]
+           ,[PHILHEALTH]
+           ,[PAGIBIG]
+           ,[TIN]
+           ,[Employee_Image]
+           ,[RFID_Code]
+           ,[Employee_Status]
+		   ,[Deduct_Philhealth]
+		   ,[Deduct_SSS]
+		   ,[Deduct_PAGIBIG]
+		   ,[Deduct_TIN]
+		   ,[Contact_Person]
+		   ,[Contact_Person_Relationship]
+		   ,[Contact_Person_Contact])
+     VALUES
+			(@Employee_ID,
+			@Position,
+			@Position_Status,
+			@Department,
+			@Date_Hired,
+			@Lastname,
+			@Firstname,
+			@Middlename,
+			@NameExtension,
+			@Gender,
+			@Marital_Status,
+			@Birthdate,
+			@Birthplace,
+			@Contact_No,
+			@Email_Address,
+			@House_No,
+			@Street_Name,
+			@Barangay,
+			@Municipality,
+			@City_Province,
+			@SSS,
+			@PHILHEALTH,
+			@PAGIBIG,
+			@TIN,
+			@Employee_Image,
+			@RFID_Code,
+			@Employee_Status,
+			@Deduct_PHILHEALTH,
+			@Deduct_SSS,
+			@Deduct_PAGIBIG,
+			@Deduct_TIN,
+			@Contact_Person,
+			@Contact_Person_Relationship,
+			@Contact_Person_Contact);
+END
+SQL_STORED_PROCEDURE|REGISTER_EMPLOYEE_ATTENDACE|CREATE PROC REGISTER_EMPLOYEE_ATTENDACE
+
+	@Employee_ID AS varchar(100),
+    @Time_In_Date AS datetime,
+	@Day_Type AS varchar(100)
+
+
+AS
+BEGIN
+
+INSERT INTO [dbo].[TBL_EMPLOYEE_ATTENDANCE]
+           ([Employee_ID]
+           ,[Time_In_Date]
+           ,[Day_Type])
+     VALUES
+           (@Employee_ID,
+			@Time_In_Date,
+			@Day_Type)
+
+END
+
+SQL_STORED_PROCEDURE|REGISTER_EMPLOYEE_ATTENDACE_OUT|CREATE PROC [dbo].[REGISTER_EMPLOYEE_ATTENDACE_OUT]
+
+	@Employee_ID AS varchar(100),
+    @Time_Out_Date AS datetime,
+	@Date as Date
+
+
+AS
+BEGIN
+
+UPDATE [dbo].[TBL_EMPLOYEE_ATTENDANCE]
+   SET [Time_Out_Date] = @Time_Out_Date
+ WHERE Employee_ID = @Employee_ID AND CONVERT(VARCHAR(10), Time_In_Date, 111)=@Date
+
+
+END
+SQL_STORED_PROCEDURE|REGISTER_EMPLOYEE_ATTENDANCE_FROM_EXCEL|CREATE PROC REGISTER_EMPLOYEE_ATTENDANCE_FROM_EXCEL
+
+	@Employee_ID AS varchar(100),
+    @Time_In_Date AS datetime,
+    @Time_Out_Date AS datetime,
+    @Day_Type AS varchar(100),
+    @Approved_Time_In AS time(7),
+    @Approved_Time_Out AS time(7)
+
+AS
+
+BEGIN
+
+INSERT INTO [dbo].[TBL_EMPLOYEE_ATTENDANCE]
+           ([Employee_ID]
+           ,[Time_In_Date]
+           ,[Time_Out_Date]
+           ,[Day_Type]
+           ,[Approved_Time_In]
+           ,[Approved_Time_Out])
+     VALUES
+           (@Employee_ID,
+			@Time_In_Date,
+			@Time_Out_Date,
+			@Day_Type,
+			@Approved_Time_In,
+			@Approved_Time_Out)
+END
+
+SQL_STORED_PROCEDURE|REGISTER_EMPLOYEE_ATTENDANCE_IN|CREATE PROC [dbo].[REGISTER_EMPLOYEE_ATTENDANCE_IN]
+
+	@Employee_ID AS varchar(100),
+    @Time_In_Date AS  datetime,
+    @Time_Out_Date AS datetime,
+	@Approved_Time_In as time,
+	@Approved_Time_Out as time,
+    @Day_Type AS varchar(100)
+
+AS
+
+BEGIN 
+
+
+INSERT INTO [dbo].[TBL_EMPLOYEE_ATTENDANCE]
+           ([Employee_ID]
+           ,[Time_In_Date]
+           ,[Time_Out_Date]
+		   ,[Approved_Time_In]
+		   ,[Approved_Time_Out]
+           ,[Day_Type])
+     VALUES
+           (@Employee_ID,
+			@Time_In_Date,
+			@Time_Out_Date,
+			@Approved_Time_In,
+			@Approved_Time_Out,
+			@Day_Type)
+
+
+END
+SQL_STORED_PROCEDURE|REGISTER_EMPLOYEE_LIABILITY|CREATE PROC REGISTER_EMPLOYEE_LIABILITY
+	@Employee_ID AS VARCHAR(100),
+	@Liability_Date AS DATE,
+	@Liability_Type AS VARCHAR(100),
+	@Liability_Amount AS MONEY
+AS
+
+BEGIN
+
+
+INSERT INTO [dbo].[TBL_EMPLOYEE_LIABILITY]
+           ([Employee_ID]
+           ,[Liability_Date]
+           ,[Liability_Type]
+           ,[Liability_Amount])
+     VALUES
+           (@Employee_ID,
+			@Liability_Date,
+			@Liability_Type,
+			@Liability_Amount)
+
+
+
+END
+SQL_STORED_PROCEDURE|REGISTER_FINGERPRINT|CREATE PROC REGISTER_FINGERPRINT
+
+	@Employee_ID as varchar(100),
+	@FP_Template as image
+	
+AS
+	
+BEGIN
+	INSERT INTO TBL_EMPLOYEE_AUTHENTICATION(Employee_ID, Fingerprint_Template) 
+	VALUES(@Employee_ID, @FP_Template);
+END
+SQL_STORED_PROCEDURE|REGISTER_HOLIDAY|CREATE PROC REGISTER_HOLIDAY
+	
+	@Holiday_Type AS varchar(100),
+    @Holiday_Name AS varchar(100),
+    @Holiday_Date AS datetime,
+    @Calendar_Year AS varchar(100)
+
+
+AS 
+
+BEGIN
+INSERT INTO [dbo].[TBL_HOLIDAY_INFORMATION]
+           ([Holiday_Type]
+           ,[Holiday_Name]
+           ,[Holiday_Date]
+           ,[Calendar_Year])
+     VALUES
+           (@Holiday_Type,
+           @Holiday_Name,
+           @Holiday_Date,
+           @Calendar_Year);
+END
+SQL_STORED_PROCEDURE|REGISTER_HOLIDAY_COMPUTATION|CREATE PROC REGISTER_HOLIDAY_COMPUTATION
+
+	@Holiday_Type AS varchar(100),
+    @Additional_Pay AS  int,
+    @Workday_Pay AS int,
+    @Overtime_Pay AS int
+
+AS
+
+BEGIN 
+
+INSERT INTO [dbo].[TBL_HOLIDAY_COMPUTATION]
+           ([Holiday_Type]
+           ,[Additional_Pay]
+           ,[Workday_Pay]
+           ,[Overtime_Pay])
+     VALUES
+           (@Holiday_Type,
+			@Additional_Pay,
+			@Workday_Pay,
+			@Overtime_Pay)
+END
+SQL_STORED_PROCEDURE|REGISTER_OVERTIME_REQUEST|CREATE PROC [dbo].[REGISTER_OVERTIME_REQUEST]
+
+	@Sender_ID AS VARCHAR(100)
+	,@Receiver_ID AS VARCHAR(100)
+	,@Approve_Time_In AS TIME
+	,@Approve_Time_Out AS TIME
+	,@Request_Description AS TEXT
+	,@Request_Status AS VARCHAR(100)
+	,@Date_Attended AS Date
+	,@Employee_ID AS VARCHAR(100)
+
+AS
+
+BEGIN
+
+IF EXISTS(SELECT * FROM TBL_OVERTIME_REQUEST WHERE Employee_ID = @Employee_ID AND Date_Attended=@Date_Attended AND Request_Status = @Request_Status)
+	PRINT 'NOTHING TO DO'
+ELSE
+
+	INSERT INTO [dbo].[TBL_OVERTIME_REQUEST]
+           ([Sender_ID]
+           ,[Receiver_ID]
+           ,[Approve_Time_In]
+           ,[Approve_Time_Out]
+           ,[Request_Description]
+           ,[Request_Status]
+		   ,[Date_Attended]
+		   ,[Employee_ID])
+     VALUES
+           (@Sender_ID
+			,@Receiver_ID
+			,@Approve_Time_In
+			,@Approve_Time_Out
+			,@Request_Description
+			,@Request_Status
+			,@Date_Attended,
+			@Employee_ID)
+
+
+END
+
+SQL_STORED_PROCEDURE|REGISTER_POSITION|CREATE PROC REGISTER_POSITION
+	@Position as varchar(100),
+	@Salary_Type as varchar(100),
+	@Salary_Rate as money
+AS
+
+BEGIN
+	INSERT INTO TBL_POSITION_INFORMATION (Position, Salary_Type, Salary_Rate)
+	VALUES (@Position, @Salary_Type, @Salary_Rate);
+END
+SQL_STORED_PROCEDURE|REGISTER_SYSTEM_LOGS|
+CREATE PROCEDURE REGISTER_SYSTEM_LOGS
+
+		@Employee_ID AS varchar(100)
+       ,@LogDate AS datetime
+       ,@ActivityLog AS text
+	
+AS
+BEGIN
+
+INSERT INTO [dbo].[TBL_SYSTEM_LOGS]
+           ([Employee_ID]
+           ,[LogDate]
+           ,[ActivityLog])
+     VALUES
+           (@Employee_ID
+			,@LogDate
+			,@ActivityLog)
+
+
+END
+
+
+SQL_STORED_PROCEDURE|REMOVE_HOLIDAY|CREATE PROC REMOVE_HOLIDAY
+
+@Holiday_Name varchar(255)
+
+AS
+BEGIN
+
+	DELETE TBL_HOLIDAY_INFORMATION WHERE Holiday_Name = @Holiday_Name
+
+END
+
+SQL_STORED_PROCEDURE|RETRIEV_SYSTEM_LOGS|CREATE PROC RETRIEV_SYSTEM_LOGS
+
+AS
+
+BEGIN
+
+
+SELECT S.[Employee_ID]
+	,I.Firstname + ' ' + I.Lastname AS Full_Name
+      ,[LogDate]
+      ,[ActivityLog]
+  FROM [dbo].[TBL_SYSTEM_LOGS] AS S INNER JOIN TBL_EMPLOYEE_INFORMATION AS I ON S.Employee_ID = I.Employee_ID
+
+END
+
+SQL_STORED_PROCEDURE|RETRIEVE_ADMIN_ACCOUNT_INFORMATION|CREATE PROC RETRIEVE_ADMIN_ACCOUNT_INFORMATION
+
+@Username as varchar(255),
+@Password as varchar(255)
+
+AS
+
+BEGIN
+
+SELECT I.[Employee_ID]
+		,I.[Firstname] + ' ' + I.[Lastname] AS [FullName]
+		,I.[Position]
+		,I.[Department]
+		,I.Employee_Image
+		,A.[Account_Type]
+
+FROM TBL_EMPLOYEE_INFORMATION AS I INNER JOIN TBL_ADMINISTRATOR_ACCOUNT AS A
+ON I.Employee_ID = A.Employee_ID
+WHERE A.Admin_Username = @Username AND A.Admin_Password = HASHBYTES('SHA1', @Password)
+
+END
+
+
+
+
+SQL_STORED_PROCEDURE|RETRIEVE_ALL_APPROVER_ACCOUNT|CREATE PROC RETRIEVE_ALL_APPROVER_ACCOUNT
+
+@Account_Type as varchar(100)
+
+AS
+BEGIN
+
+SELECT [Employee_ID]
+      ,[Account_Type]
+      ,[Admin_Username]
+      ,[Admin_Password]
+  FROM [dbo].[TBL_ADMINISTRATOR_ACCOUNT]
+  WHERE Account_Type = @Account_Type
+
+END
+
+SQL_STORED_PROCEDURE|RETRIEVE_DEPARTMENT|CREATE PROC [dbo].[RETRIEVE_DEPARTMENT]
+
+AS
+BEGIN
+	SELECT [Department_Name]
+		,[Department_Head]
+	FROM [dbo].[TBL_DEPARTMENT];
+END
+SQL_STORED_PROCEDURE|RETRIEVE_EMPLOYEE_FINGERPRINT|CREATE PROC RETRIEVE_EMPLOYEE_FINGERPRINT
+	@Employee_ID AS varchar(100)
+AS
+BEGIN
+	SELECT Fingerprint_Template 
+	FROM TBL_EMPLOYEE_AUTHENTICATION
+	WHERE Employee_ID = @Employee_ID
+END
+SQL_STORED_PROCEDURE|RETRIEVE_EMPLOYEE_INFORMATION_BY_ID|CREATE PROC RETRIEVE_EMPLOYEE_INFORMATION_BY_ID
+
+	@Employee_ID as varchar(100)
+	
+AS
+
+BEGIN
+
+SELECT * FROM TBL_EMPLOYEE_INFORMATION INNER JOIN TBL_POSITION_INFORMATION
+		ON TBL_EMPLOYEE_INFORMATION.Position = TBL_POSITION_INFORMATION.Position
+		WHERE Employee_ID = @Employee_ID
+END
+SQL_STORED_PROCEDURE|RETRIEVE_EMPLOYEE_LIABILITY|CREATE PROC [dbo].[RETRIEVE_EMPLOYEE_LIABILITY]
+	@Employee_ID AS VARCHAR(100)
+AS
+
+BEGIN
+
+
+SELECT [Liability_Date]
+      ,[Liability_Type]
+      ,[Liability_Amount]
+  FROM [dbo].[TBL_EMPLOYEE_LIABILITY]
+  WHERE [Employee_ID] = @Employee_ID
+  ORDER BY [Liability_Date] DESC
+
+	
+END
+SQL_STORED_PROCEDURE|RETRIEVE_EMPLOYEE_WORK_HOURS|CREATE PROC [dbo].[RETRIEVE_EMPLOYEE_WORK_HOURS]
+	@Start AS DATETIME,
+	@End AS DATETIME,
+	@ID as varchar(100)
+AS
+
+BEGIN
+ SELECT [Employee_ID]
+      ,[Time_In_Date]
+      ,[Time_Out_Date]
+      ,[Day_Type]
+	  ,CASE WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<= Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '17:00'
+	  THEN (DATEDIFF(MINUTE, Approved_Time_In, '17:00')/60)-1 
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)>Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00'
+	  THEN (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), '17:00')/60)-1
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<= Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)< '17:00' AND (CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '13:00')
+	  THEN (DATEDIFF(MINUTE, Approved_Time_In, CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)-1
+	  WHEN (CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '13:00')
+	  THEN (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60) -1
+	  ELSE (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)
+	  END AS [Regular_Hours]
+	  ,CASE WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME) <= '8:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00'
+	  THEN 0
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME) > '8:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00'
+	  THEN ABS(DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), '17:00')%60)
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) <= '13:00'
+	  THEN 0
+	  ELSE ABS(DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))%60)
+	  END AS [Regular_Minutes],
+	  CASE WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= Approved_Time_Out
+	  THEN (DATEDIFF(MINUTE, '17:00', Approved_Time_Out)/60)
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) < Approved_Time_Out AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) > '17:00'
+	  THEN (DATEDIFF(MINUTE, '17:00', CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)
+	  ELSE 0
+	  END AS [Overtime_Hours],
+	  CASE WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= Approved_Time_Out
+	  THEN	(DATEDIFF(MINUTE, '17:00', Approved_Time_Out)%60)
+	  WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) < Approved_Time_Out
+	  THEN (DATEDIFF(MINUTE, '17:00', CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))%60)
+	  ELSE 0
+	  END AS [Overtime_Minutes]
+  FROM [dbo].[TBL_EMPLOYEE_ATTENDANCE] WHERE Employee_ID = @ID AND Time_In_Date BETWEEN @Start AND @END;
+END
+SQL_STORED_PROCEDURE|RETRIEVE_EMPLOYEE_WORK_HOURS_REPORT|
+CREATE PROC [dbo].[RETRIEVE_EMPLOYEE_WORK_HOURS_REPORT]
+	@Start AS DATETIME,
+	@End AS DATETIME
+AS
+
+BEGIN
+SELECT A.[Employee_ID]
+		,I.Firstname
+		,I.Lastname
+		,I.NameExtension
+		,I.Position
+		,I.Department
+		,CONVERT(VARCHAR(10),CAST(A.[Time_In_Date] AS TIME),0) AS [Time_In_Date]
+		,CONVERT(VARCHAR(8),CAST(A.[Time_Out_Date] AS TIME),0) AS [Time_Out_Date]
+		,A.[Day_Type]
+		,DATENAME(WEEKDAY,A.[Time_In_Date]) AS Day_Of_Week
+		,CONVERT(VARCHAR(10), A.[Time_In_Date], 111) AS Date_Attended
+		,CASE WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<= Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '17:00'
+	  THEN (DATEDIFF(MINUTE, Approved_Time_In, '17:00')/60)-1 
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)>Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00'
+	  THEN (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), '17:00')/60)-1
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<= Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)< '17:00' AND (CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '13:00')
+	  THEN (DATEDIFF(MINUTE, Approved_Time_In, CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)-1
+	  WHEN (CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '13:00')
+	  THEN (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60) -1
+	  ELSE (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)
+	  END AS [Regular_Hours]
+	  ,CASE WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME) <= '8:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00'
+	  THEN 0
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME) > '8:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00'
+	  THEN ABS(DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), '17:00')%60)
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) <= '13:00'
+	  THEN 0
+	  ELSE ABS(DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))%60)
+	  END AS [Regular_Minutes],
+	  CASE WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= Approved_Time_Out
+	  THEN (DATEDIFF(MINUTE, '17:00', Approved_Time_Out)/60)
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) < Approved_Time_Out AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) > '17:00'
+	  THEN (DATEDIFF(MINUTE, '17:00', CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)
+	  ELSE 0
+	  END AS [Overtime_Hours],
+	  CASE WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= Approved_Time_Out
+	  THEN	(DATEDIFF(MINUTE, '17:00', Approved_Time_Out)%60)
+	  WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) < Approved_Time_Out
+	  THEN (DATEDIFF(MINUTE, '17:00', CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))%60)
+	  ELSE 0
+	  END AS [Overtime_Minutes]
+  FROM [dbo].[TBL_EMPLOYEE_ATTENDANCE] AS A INNER JOIN TBL_EMPLOYEE_INFORMATION AS I ON A.Employee_ID = I.Employee_ID
+  WHERE A.Time_In_Date BETWEEN @Start AND @END
+ END
+
+SQL_STORED_PROCEDURE|RETRIEVE_EMPLOYEEINFO|CREATE PROC [dbo].[RETRIEVE_EMPLOYEEINFO]
+
+AS
+
+BEGIN
+	SELECT TOP 1000 [Employee_ID]
+	  ,[Position]
+      ,[Department]
+      ,CASE WHEN [NameExtension] IS NULL
+	  THEN [Lastname] + ', ' + [Firstname] + ' ' + [Middlename]
+	  ELSE [Lastname] + ' ' + [NameExtension] +', ' + [Firstname] + ' ' + [Middlename]
+	  END AS [FullName],
+	  Employee_Status
+  FROM [dbo].[TBL_EMPLOYEE_INFORMATION]
+END
+SQL_STORED_PROCEDURE|RETRIEVE_EMPLOYEEINFO_BY_ID|CREATE PROC [dbo].[RETRIEVE_EMPLOYEEINFO_BY_ID]
+	@RFID_Code AS VARCHAR(255)
+AS 
+
+BEGIN
+	SELECT * FROM TBL_EMPLOYEE_INFORMATION INNER JOIN TBL_EMPLOYEE_AUTHENTICATION
+	ON TBL_EMPLOYEE_INFORMATION.Employee_ID = TBL_EMPLOYEE_AUTHENTICATION.Employee_ID WHERE RFID_Code=@RFID_Code AND TBL_EMPLOYEE_INFORMATION.Employee_Status = 'ACTIVE'
+END
+SQL_STORED_PROCEDURE|RETRIEVE_HOLIDAY_COMPUTATION|CREATE PROC [dbo].[RETRIEVE_HOLIDAY_COMPUTATION]
+
+AS
+
+BEGIN 
+
+
+
+SELECT [Holiday_Type]
+      ,[Additional_Pay]
+      ,[Workday_Pay]
+      ,[Overtime_Pay]
+  FROM [dbo].[TBL_HOLIDAY_COMPUTATION]
+
+
+END;
+SQL_STORED_PROCEDURE|RETRIEVE_HOLIDAY_COUNT_BY_TYPE|CREATE PROC RETRIEVE_HOLIDAY_COUNT_BY_TYPE
+
+@Type as varchar(100),
+@StartDate as Date,
+@EndDate as Date
+
+AS
+
+BEGIN
+
+SELECT COUNT([Holiday_Type]) AS Total_Holiday_Count
+FROM TBL_HOLIDAY_INFORMATION
+WHERE Holiday_Type = @Type AND Holiday_Date BETWEEN @StartDate AND @EndDate
+
+END
+SQL_STORED_PROCEDURE|RETRIEVE_HOLIDAY_INFORMATION|CREATE PROC RETRIEVE_HOLIDAY_INFORMATION
+
+AS
+
+BEGIN
+
+SELECT [Holiday_Type]
+      ,[Holiday_Name]
+      ,[Holiday_Date]
+      ,[Calendar_Year]
+  FROM [dbo].[TBL_HOLIDAY_INFORMATION]
+
+
+END
+SQL_STORED_PROCEDURE|RETRIEVE_HOLIDAY_PAYMENT_BY_TYPE|CREATE PROC [dbo].[RETRIEVE_HOLIDAY_PAYMENT_BY_TYPE]
+
+@Type as varchar(100)
+
+AS
+
+BEGIN
+
+SELECT TBL_HOLIDAY_COMPUTATION.Additional_Pay 
+FROM TBL_HOLIDAY_INFORMATION INNER JOIN TBL_HOLIDAY_COMPUTATION
+ON TBL_HOLIDAY_INFORMATION.Holiday_Type = TBL_HOLIDAY_COMPUTATION.Holiday_Type
+WHERE TBL_HOLIDAY_INFORMATION.Holiday_Type = @Type
+
+END
+SQL_STORED_PROCEDURE|RETRIEVE_OVERTIME_REQUEST|CREATE PROC RETRIEVE_OVERTIME_REQUEST
+
+--@Time_In_Date As Date,
+@Request_Status AS VARCHAR(100),
+@Receiver_ID AS VARCHAR(100)
+
+AS
+BEGIN
+
+SELECT A.[Employee_ID]
+	  ,I.Firstname + ' ' + I.Lastname AS [Fullname]
+      ,[Time_In_Date]
+      ,[Time_Out_Date]
+      ,[Day_Type]
+      ,CONVERT(VARCHAR(5),[Approve_Time_In],108) AS [Approved_Time_In]
+      ,CONVERT(VARCHAR(5),[Approve_Time_Out],108) AS [Approved_Time_Out]
+	  ,O.Request_Description
+FROM TBL_OVERTIME_REQUEST AS O INNER JOIN TBL_EMPLOYEE_ATTENDANCE AS A ON O.Employee_ID = A.Employee_ID
+							INNER JOIN TBL_EMPLOYEE_INFORMATION AS I ON O.Employee_ID = I.Employee_ID
+											
+WHERE O.Request_Status = @Request_Status AND O.Date_Attended = CONVERT(VARCHAR(10), A.Time_In_Date, 111)
+AND O.Receiver_ID = @Receiver_ID
+
+
+END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SQL_STORED_PROCEDURE|RETRIEVE_POSITION|CREATE PROC [dbo].[RETRIEVE_POSITION]
+
+AS
+BEGIN
+	SELECT [Position]
+      ,[Salary_Type]
+      ,[Salary_Rate]
+	FROM [dbo].[TBL_POSITION_INFORMATION]
+END
+SQL_STORED_PROCEDURE|RETRIEVE_TIME_ATTENDANCE|CREATE PROC [dbo].[RETRIEVE_TIME_ATTENDANCE]
+	
+	@Employee_ID as varchar(100),
+	@Time_In_Date as date
+
+
+AS
+
+BEGIN 
+
+
+SELECT [Employee_ID]
+      ,CONVERT(VARCHAR(5),[Time_In_Date],108) AS [Time_In_Date]
+      ,CONVERT(VARCHAR(5),[Time_Out_Date],108) AS [Time_Out_Date]
+      ,[Day_Type]
+      ,CONVERT(VARCHAR(5),[Approved_Time_In],108) AS [Approved_Time_In]
+      ,CONVERT(VARCHAR(5),[Approved_Time_Out],108) AS [Approved_Time_Out]
+FROM [dbo].[TBL_EMPLOYEE_ATTENDANCE]
+WHERE CONVERT(VARCHAR(10), Time_In_Date, 111) = @Time_In_Date AND Employee_ID = @Employee_ID
+
+
+
+END
+
+SQL_STORED_PROCEDURE|RETRIEVE_TOTAL_ADDITIONAL_PAY|CREATE PROC [dbo].[RETRIEVE_TOTAL_ADDITIONAL_PAY]
+	@StartDate AS DATE,
+	@EndDate AS DATE
+AS
+
+BEGIN
+	SELECT SUM(Additional_Pay) AS Total_Additional_Payment
+	FROM(SELECT CAST('2020-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth, Additional_Pay
+	FROM TBL_HOLIDAY_INFORMATION INNER JOIN TBL_HOLIDAY_COMPUTATION ON TBL_HOLIDAY_INFORMATION.Holiday_Type = TBL_HOLIDAY_COMPUTATION.Holiday_Type 
+	WHERE Calendar_Year = 'EVERY YEAR') as tbl_Holiday 
+	WHERE (DayMonth BETWEEN @StartDate AND @EndDate);
+END
+SQL_STORED_PROCEDURE|RETRIEVE_TOTAL_EMERGENCY_HOLIDAY|CREATE PROC RETRIEVE_TOTAL_EMERGENCY_HOLIDAY
+	@StartDate AS DATE,
+	@EndDate AS DATE
+AS
+
+BEGIN
+	SELECT COUNT(Holiday_Date) AS Total_Emergency_Holiday FROM TBL_HOLIDAY_INFORMATION 
+	WHERE Calendar_Year = 'CURRENT YEAR' AND Holiday_Date BETWEEN @StartDate AND @EndDate
+END
+SQL_STORED_PROCEDURE|RETRIEVE_TOTAL_HOLIDAY|CREATE PROC [dbo].[RETRIEVE_TOTAL_HOLIDAY]
+	@StartDate AS DATE,
+	@EndDate AS DATE
+AS
+
+BEGIN
+	SELECT COUNT(DayMonth) AS Total_Yearly_Holiday_Count
+		FROM(SELECT CAST(CONVERT(char,YEAR(@StartDate))+'-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth 
+	FROM TBL_HOLIDAY_INFORMATION WHERE Calendar_Year = 'EVERY YEAR') as tbl_Holiday 
+	WHERE (DayMonth BETWEEN @StartDate AND @EndDate);
+END
+SQL_STORED_PROCEDURE|RETRIEVE_TOTAL_LIABILITY|CREATE PROC [dbo].[RETRIEVE_TOTAL_LIABILITY]
+	@StartDate AS DATE,
+	@EndDate AS DATE
+AS 
+
+BEGIN	
+
+SELECT TBL_EMPLOYEE_INFORMATION.Employee_ID, 
+	CASE WHEN TBL_EMPLOYEE_LIABILITY.Total_Liability_Amount IS NULL
+	THEN 0
+	ELSE TBL_EMPLOYEE_LIABILITY.Total_Liability_Amount
+	END AS Total_Liability_Amount
+FROM TBL_EMPLOYEE_INFORMATION FULL OUTER JOIN (SELECT Employee_ID,SUM(liability_Amount) AS Total_Liability_Amount FROM TBL_EMPLOYEE_LIABILITY
+	WHERE Liability_Type='CASH ADVANCE' AND Liability_Date BETWEEN @StartDate AND @EndDate
+	GROUP BY Employee_ID) AS TBL_EMPLOYEE_LIABILITY
+ON TBL_EMPLOYEE_INFORMATION.Employee_ID = TBL_EMPLOYEE_LIABILITY.Employee_ID;
+
+END
+SQL_STORED_PROCEDURE|RETRIVE_EMPLOYEE_PAYSLIP_INFORMATION|CREATE PROC [dbo].[RETRIVE_EMPLOYEE_PAYSLIP_INFORMATION]
+
+	@StartDate as Date,
+	@EndDate as Date
+
+AS
+
+BEGIN
+IF CONVERT(char,YEAR(@StartDate)) <> CONVERT(char,YEAR(@EndDate))
+Begin
+SELECT TBL_EMPLOYEE_INFORMATION.Employee_ID, Lastname, Firstname, (Total_Regular_Hours + (((Total_Regular_Minutes/60.00)*100)/100)) AS [Total_Regular_Hours],
+		(Total_Overtime_Hours + (((Total_Overtime_Minutes/60.00)*100)/100)) AS [Total_Overtime_Hours],Salary_Rate, Salary_Type, Total_Work_Days, Deduct_Philhealth,
+		Deduct_SSS, Deduct_PAGIBIG, Deduct_TIN,
+		CASE WHEN TBL_EMPLOYEE_INFORMATION.Date_Hired > @StartDate
+		THEN (SELECT COUNT(DayMonth) AS Total_Yearly_Holiday_Count FROM(
+				SELECT CAST(CONVERT(char,YEAR(@StartDate))+'-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth
+				FROM TBL_HOLIDAY_INFORMATION WHERE Calendar_Year = 'EVERY YEAR' AND Holiday_Type='REGULAR HOLIDAY') as tbl_Holiday 
+				WHERE (DayMonth BETWEEN TBL_EMPLOYEE_INFORMATION.Date_Hired AND @EndDate) OR DayMonth between CONVERT(char,YEAR(@StartDate))+'-01-01' and CONVERT(char,YEAR(@StartDate))+'-01-10')
+		ELSE (SELECT COUNT(DayMonth) AS Total_Yearly_Holiday_Count FROM(
+				SELECT CAST(CONVERT(char,YEAR(@StartDate))+'-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth
+				FROM TBL_HOLIDAY_INFORMATION WHERE Calendar_Year = 'EVERY YEAR' AND Holiday_Type='REGULAR HOLIDAY') as tbl_Holiday 
+				WHERE (DayMonth BETWEEN @StartDate AND @EndDate) OR DayMonth between CONVERT(char,YEAR(@StartDate))+'-01-01' and CONVERT(char,YEAR(@StartDate))+'-01-10') END AS RegularHolidayCount,
+		CASE WHEN TBL_EMPLOYEE_INFORMATION.Date_Hired > @StartDate
+		THEN (SELECT COUNT(DayMonth) AS Total_Yearly_Holiday_Count FROM(
+				SELECT CAST(CONVERT(char,YEAR(@StartDate))+'-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth
+				FROM TBL_HOLIDAY_INFORMATION WHERE Calendar_Year = 'EVERY YEAR' AND Holiday_Type='SPECIAL HOLIDAY') as tbl_Holiday 
+				WHERE (DayMonth BETWEEN TBL_EMPLOYEE_INFORMATION.Date_Hired AND @EndDate) OR DayMonth between CONVERT(char,YEAR(@StartDate))+'-01-01' and CONVERT(char,YEAR(@StartDate))+'-01-10')
+		ELSE (SELECT COUNT(DayMonth) AS Total_Yearly_Holiday_Count FROM(
+				SELECT CAST(CONVERT(char,YEAR(@StartDate))+'-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth
+				FROM TBL_HOLIDAY_INFORMATION WHERE Calendar_Year = 'EVERY YEAR' AND Holiday_Type='SPECIAL HOLIDAY') as tbl_Holiday 
+				WHERE (DayMonth BETWEEN @StartDate AND @EndDate) OR DayMonth between CONVERT(char,YEAR(@StartDate))+'-01-01' and CONVERT(char,YEAR(@StartDate))+'-01-10') END AS SpecialHolidayCount
+		FROM TBL_EMPLOYEE_INFORMATION INNER JOIN TBL_POSITION_INFORMATION ON TBL_EMPLOYEE_INFORMATION.Position = TBL_POSITION_INFORMATION.Position
+		INNER JOIN(SELECT Employee_ID, SUM(Regular_Hours) as [Total_Regular_Hours], SUM(Regular_Minutes) as [Total_Regular_Minutes], 
+					SUM(Overtime_Hours) as [Total_Overtime_Hours], SUM(Overtime_Minutes) AS [Total_Overtime_Minutes], COUNT(Time_In_Date) AS [Total_Work_Days]  
+	FROM(SELECT [Employee_ID]
+      ,[Time_In_Date]
+      ,[Time_Out_Date]
+      ,[Day_Type]
+	  ,CASE WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<= Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '17:00'
+	  THEN (DATEDIFF(MINUTE, Approved_Time_In, '17:00')/60)-1 
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)>Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00'
+	  THEN (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), '17:00')/60)-1
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<= Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)< '17:00' AND (CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '13:00')
+	  THEN (DATEDIFF(MINUTE, Approved_Time_In, CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)-1
+	  WHEN (CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '13:00')
+	  THEN (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60) -1
+	  ELSE (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)
+	  END AS [Regular_Hours]
+	  ,CASE WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME) <= '8:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00'
+	  THEN 0
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME) > '8:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00'
+	  THEN ABS(DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), '17:00')%60)
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) <= '13:00'
+	  THEN 0
+	  ELSE ABS(DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))%60)
+	  END AS [Regular_Minutes],
+	  CASE WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= Approved_Time_Out
+	  THEN (DATEDIFF(MINUTE, '17:00', Approved_Time_Out)/60)
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) < Approved_Time_Out AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) > '17:00'
+	  THEN (DATEDIFF(MINUTE, '17:00', CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)
+	  ELSE 0
+	  END AS [Overtime_Hours],
+	  CASE WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= Approved_Time_Out
+	  THEN	(DATEDIFF(MINUTE, '17:00', Approved_Time_Out)%60)
+	  WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) < Approved_Time_Out
+	  THEN (DATEDIFF(MINUTE, '17:00', CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))%60)
+	  ELSE 0
+	  END AS [Overtime_Minutes]
+  FROM [dbo].[TBL_EMPLOYEE_ATTENDANCE] WHERE Time_In_Date BETWEEN @StartDate AND @EndDate) AS TBL_TOTAL_WORK_HOURS GROUP BY Employee_ID) AS A 
+  ON TBL_EMPLOYEE_INFORMATION.Employee_ID = A.Employee_ID WHERE TBL_EMPLOYEE_INFORMATION.Date_Hired < @EndDate AND TBL_EMPLOYEE_INFORMATION.Employee_Status='ACTIVE';
+End
+
+Else
+Begin
+SELECT TBL_EMPLOYEE_INFORMATION.Employee_ID, Lastname, Firstname, (Total_Regular_Hours + (((Total_Regular_Minutes/60.00)*100)/100)) AS [Total_Regular_Hours],
+		(Total_Overtime_Hours + (((Total_Overtime_Minutes/60.00)*100)/100)) AS [Total_Overtime_Hours],Salary_Rate, Salary_Type, Total_Work_Days, Deduct_Philhealth,
+		Deduct_SSS, Deduct_PAGIBIG, Deduct_TIN,
+		CASE WHEN TBL_EMPLOYEE_INFORMATION.Date_Hired > @StartDate
+		THEN (SELECT COUNT(DayMonth) AS Total_Yearly_Holiday_Count FROM(
+				SELECT CAST(CONVERT(char,YEAR(@StartDate))+'-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth
+				FROM TBL_HOLIDAY_INFORMATION WHERE Calendar_Year = 'EVERY YEAR' AND Holiday_Type='REGULAR HOLIDAY') as tbl_Holiday 
+				WHERE (DayMonth BETWEEN TBL_EMPLOYEE_INFORMATION.Date_Hired AND @EndDate))
+		ELSE (SELECT COUNT(DayMonth) AS Total_Yearly_Holiday_Count FROM(
+				SELECT CAST(CONVERT(char,YEAR(@StartDate))+'-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth
+				FROM TBL_HOLIDAY_INFORMATION WHERE Calendar_Year = 'EVERY YEAR' AND Holiday_Type='REGULAR HOLIDAY') as tbl_Holiday 
+				WHERE (DayMonth BETWEEN @StartDate AND @EndDate)) END AS RegularHolidayCount,
+		CASE WHEN TBL_EMPLOYEE_INFORMATION.Date_Hired > @StartDate
+		THEN (SELECT COUNT(DayMonth) AS Total_Yearly_Holiday_Count FROM(
+				SELECT CAST(CONVERT(char,YEAR(@StartDate))+'-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth
+				FROM TBL_HOLIDAY_INFORMATION WHERE Calendar_Year = 'EVERY YEAR' AND Holiday_Type='SPECIAL HOLIDAY') as tbl_Holiday 
+				WHERE (DayMonth BETWEEN TBL_EMPLOYEE_INFORMATION.Date_Hired AND @EndDate))
+		ELSE (SELECT COUNT(DayMonth) AS Total_Yearly_Holiday_Count FROM(
+				SELECT CAST(CONVERT(char,YEAR(@StartDate))+'-' + CONVERT(char,MONTH(Holiday_Date)) + '-' + CONVERT(char,DAY(Holiday_Date)) as DATE)  AS DayMonth
+				FROM TBL_HOLIDAY_INFORMATION WHERE Calendar_Year = 'EVERY YEAR' AND Holiday_Type='SPECIAL HOLIDAY') as tbl_Holiday 
+				WHERE (DayMonth BETWEEN @StartDate AND @EndDate)) END AS SpecialHolidayCount
+		FROM TBL_EMPLOYEE_INFORMATION INNER JOIN TBL_POSITION_INFORMATION ON TBL_EMPLOYEE_INFORMATION.Position = TBL_POSITION_INFORMATION.Position
+		INNER JOIN(SELECT Employee_ID, SUM(Regular_Hours) as [Total_Regular_Hours], SUM(Regular_Minutes) as [Total_Regular_Minutes], 
+					SUM(Overtime_Hours) as [Total_Overtime_Hours], SUM(Overtime_Minutes) AS [Total_Overtime_Minutes], COUNT(Time_In_Date) AS [Total_Work_Days]  
+	FROM(SELECT [Employee_ID]
+      ,[Time_In_Date]
+      ,[Time_Out_Date]
+      ,[Day_Type]
+	  ,CASE WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<= Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '17:00'
+	  THEN (DATEDIFF(MINUTE, Approved_Time_In, '17:00')/60)-1 
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)>Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00'
+	  THEN (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), '17:00')/60)-1
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<= Approved_Time_In AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)< '17:00' AND (CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '13:00')
+	  THEN (DATEDIFF(MINUTE, Approved_Time_In, CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)-1
+	  WHEN (CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME)<='12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME)>= '13:00')
+	  THEN (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60) -1
+	  ELSE (DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)
+	  END AS [Regular_Hours]
+	  ,CASE WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME) <= '8:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00'
+	  THEN 0
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME) > '8:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00'
+	  THEN ABS(DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), '17:00')%60)
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '12:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) <= '13:00'
+	  THEN 0
+	  ELSE ABS(DATEDIFF(MINUTE, CAST(CONVERT(VARCHAR(8),Time_In_Date,108) AS TIME), CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))%60)
+	  END AS [Regular_Minutes],
+	  CASE WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= Approved_Time_Out
+	  THEN (DATEDIFF(MINUTE, '17:00', Approved_Time_Out)/60)
+	  WHEN CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) < Approved_Time_Out AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) > '17:00'
+	  THEN (DATEDIFF(MINUTE, '17:00', CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))/60)
+	  ELSE 0
+	  END AS [Overtime_Hours],
+	  CASE WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= Approved_Time_Out
+	  THEN	(DATEDIFF(MINUTE, '17:00', Approved_Time_Out)%60)
+	  WHEN  CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) >= '17:00' AND CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME) < Approved_Time_Out
+	  THEN (DATEDIFF(MINUTE, '17:00', CAST(CONVERT(VARCHAR(8),Time_Out_Date,108) AS TIME))%60)
+	  ELSE 0
+	  END AS [Overtime_Minutes]
+  FROM [dbo].[TBL_EMPLOYEE_ATTENDANCE] WHERE Time_In_Date BETWEEN @StartDate AND @EndDate) AS TBL_TOTAL_WORK_HOURS GROUP BY Employee_ID) AS A 
+  ON TBL_EMPLOYEE_INFORMATION.Employee_ID = A.Employee_ID WHERE TBL_EMPLOYEE_INFORMATION.Date_Hired < @EndDate AND TBL_EMPLOYEE_INFORMATION.Employee_Status='ACTIVE';
+End
+
+END
+SQL_STORED_PROCEDURE|RETRIVE_GOVERNMENT_DEDUCTION|CREATE PROC [dbo].[RETRIVE_GOVERNMENT_DEDUCTION]
+	@Deduction_Name AS varchar(100)
+AS
+
+BEGIN
+
+SELECT [Employee_Fee]
+
+  FROM [dbo].[TBL_DEDUCTION_INFORMATION]
+  WHERE Deduction_Name = @Deduction_Name
+END
+SQL_STORED_PROCEDURE|SEARCH_EMPLOYEE_INFORMATION|CREATE PROC [dbo].[SEARCH_EMPLOYEE_INFORMATION]
+
+@Search as varchar(255)
+
+AS
+
+BEGIN
+
+SELECT [Employee_ID]
+	  ,[Position]
+      ,[Department]
+      ,CASE WHEN [NameExtension] IS NULL
+	  THEN [Lastname] + ', ' + [Firstname] + ' ' + [Middlename]
+	  ELSE [Lastname] + ' ' + [NameExtension] +', ' + [Firstname] + ' ' + [Middlename]
+	  END AS [FullName]
+  FROM [dbo].[TBL_EMPLOYEE_INFORMATION]
+  WHERE Employee_ID LIKE '%'+@Search+'%' OR RFID_Code LIKE '%'+@Search+'%' OR Firstname LIKE '%'+@Search+'%' OR Lastname LIKE '%'+@Search+'%'OR Firstname+' '+Lastname LIKE '%'+@Search+'%'
+END
+
+SQL_STORED_PROCEDURE|UPDATE_EARLYDUTY_OVERTIME|CREATE PROC [dbo].[UPDATE_EARLYDUTY_OVERTIME]
+	
+	@Employee_ID AS VARCHAR(100),
+	@Time_In_Date as DateTime,
+	@Time_Out_Date as Datetime,
+	@Approved_Time_In AS time,
+	@Approved_Time_Out AS time,
+	@Date AS Date
+AS
+
+BEGIN
+
+
+UPDATE [dbo].[TBL_EMPLOYEE_ATTENDANCE]
+   SET [Time_In_Date] = @Time_In_Date
+		,[Time_Out_Date] = @Time_Out_Date
+		,[Approved_Time_In] = @Approved_Time_In
+		,[Approved_Time_Out] = @Approved_Time_Out
+ WHERE Employee_ID = @Employee_ID AND CONVERT(VARCHAR(8),Time_In_Date,101) = CONVERT(VARCHAR(8),@Date,101)
+
+
+
+END
+
+SELECT CONVERT(VARCHAR(8),Time_In_Date,101) FROM TBL_EMPLOYEE_ATTENDANCE
+
+
+
+
+SQL_STORED_PROCEDURE|UPDATE_EMPLOYEE_INFORMATION|CREATE PROC [dbo].[UPDATE_EMPLOYEE_INFORMATION]
+	@Employee_ID AS varchar(100),
+	@Position AS varchar(100),
+	@Position_Status AS varchar(100),
+	@Department AS varchar(100),
+	@Date_Hired AS datetime,
+	@Lastname AS varchar(100),
+	@Firstname AS varchar(100),
+	@Middlename AS varchar(100),
+	@NameExtension AS varchar(10),
+	@Gender AS varchar(20),
+	@Marital_Status AS varchar(50),
+	@Birthdate AS  datetime,
+	@Birthplace AS varchar(255),
+	@Contact_No AS varchar(20),
+	@Email_Address AS varchar(255),
+	@House_No AS varchar(50),
+	@Street_Name AS varchar(100),
+	@Barangay AS varchar(100),
+	@Municipality AS varchar(100),
+	@City_Province AS varchar(100),
+	@SSS AS varchar(100),
+	@PHILHEALTH AS varchar(100),
+	@PAGIBIG AS varchar(100),
+	@TIN AS varchar(100),
+	@Employee_Image AS image,
+	@RFID_Code AS varchar(255),
+	@Employee_Status AS varchar(50),
+	@Deduct_PHILHEALTH AS varchar(3),
+	@Deduct_SSS AS varchar(3),
+	@Deduct_PAGIBIG AS varchar(3),
+	@Deduct_TIN AS varchar(3),
+	@Contact_Person AS VARCHAR(100),
+	@Contact_Person_Contact AS VARCHAR(50),
+	@Contact_Person_Relationship AS VARCHAR(100)
+AS
+
+BEGIN
+
+UPDATE [dbo].[TBL_EMPLOYEE_INFORMATION]
+   SET [Employee_ID] = @Employee_ID
+      ,[Position] = @Position
+      ,[Position_Status] = @Position_Status
+      ,[Department] = @Department
+      ,[Date_Hired] = @Date_Hired
+      ,[Lastname] = @Lastname
+      ,[Firstname] = @Firstname
+      ,[Middlename] = @Middlename
+      ,[NameExtension] = @NameExtension
+      ,[Gender] = @Gender
+      ,[Marital_Status] = @Marital_Status
+      ,[Birthdate] = @Birthdate
+      ,[Birthplace] = @Birthplace
+      ,[Contact_No] = @Contact_No
+      ,[Email_Address] = @Email_Address
+      ,[House_No] = @House_No
+      ,[Street_Name] = @Street_Name
+      ,[Barangay] = @Barangay
+      ,[Municipality] = @Municipality
+      ,[City_Province] = @City_Province
+      ,[SSS] =@SSS
+      ,[PHILHEALTH] = @PHILHEALTH
+      ,[PAGIBIG] = @PAGIBIG
+      ,[TIN] = @TIN
+      ,[Employee_Image] = @Employee_Image
+      ,[RFID_Code] = @RFID_Code
+      ,[Employee_Status] = @Employee_Status
+      ,[Deduct_Philhealth] = @Deduct_PHILHEALTH
+      ,[Deduct_SSS] = @Deduct_SSS
+      ,[Deduct_PAGIBIG] = @Deduct_PAGIBIG
+      ,[Deduct_TIN] = @Deduct_TIN
+	  ,[Contact_Person] = @Contact_Person
+	  ,[Contact_Person_Relationship] = @Contact_Person_Relationship
+	  ,[Contact_Person_Contact] = @Contact_Person_Contact
+ WHERE Employee_ID = @Employee_ID
+
+END
+
+SQL_STORED_PROCEDURE|UPDATE_FINGERPRINT|CREATE PROC UPDATE_FINGERPRINT
+
+	@Employee_ID as varchar(100),
+	@FP_Template as image
+	
+AS
+	
+BEGIN
+	UPDATE TBL_EMPLOYEE_AUTHENTICATION
+	SET Fingerprint_Template=@FP_Template
+	WHERE Employee_ID=@Employee_ID;
+END
+
+SQL_STORED_PROCEDURE|UPDATE_HOLIDAY|CREATE PROC [dbo].[UPDATE_HOLIDAY]
+	@Holiday_Type AS varchar(100),
+    @Holiday_Name AS varchar(100),
+    @Holiday_Date AS datetime,
+    @Calendar_Year AS varchar(100),
+	@New_Holiday_Name AS varchar(100)
+AS
+
+BEGIN
+	
+
+	UPDATE TBL_HOLIDAY_INFORMATION 
+
+	SET @Holiday_Type=@Holiday_Type,
+	Holiday_Name=@New_Holiday_Name, 
+	Holiday_Date = @Holiday_Date, 
+	Calendar_Year = @Calendar_Year 
+
+	WHERE Holiday_Name=@Holiday_Name
+
+	
+END
+
+
+
+
+
+
+
+
+
+
+
+
+SQL_STORED_PROCEDURE|UPDATE_OVERTIME_REQUEST_STATUS|CREATE PROC [dbo].[UPDATE_OVERTIME_REQUEST_STATUS]
+	
+	@Employee_ID AS VARCHAR(100),
+	@Date AS Date,
+	@Request_Status AS VARCHAR(100),
+	@Request_To_Update as VARCHAR(100)
+AS
+
+BEGIN
+
+
+ UPDATE [dbo].[TBL_OVERTIME_REQUEST]
+	SET [Request_Status] = @Request_Status
+	WHERE Employee_ID = @Employee_ID AND CONVERT(VARCHAR(8),Date_Attended,101) = @Date AND Request_Status = @Request_To_Update
+END
+
+
+
+
+=== 6. LAST 15 ATTENDANCE ROWS (format check only) ===
+TBL_ATTENDANCE_INFORMATION not found - see section 1 for the real attendance table name
+=== END ===

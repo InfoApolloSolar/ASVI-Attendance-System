@@ -1,0 +1,55 @@
+APOLLO SOLAR VENTURES INC. - Employee Management System update (Dec 2026)
+=========================================================================
+What changes
+  - Title bar, taskbar and login screen say APOLLO SOLAR VENTURES INC.
+  - Login logo and window icon load from image files (no rebuild to change them later)
+  - Reports screen: new "PEOPLE: ALL" button under ATTENDANCE REPORT.
+    Pick a department, or tick specific people (e.g. Michael and Noel).
+    Applies to both PAYROLL and ATTENDANCE REPORT. Nothing ticked = everyone, as before.
+  - Program info: company and product now Apollo Solar Ventures Inc., version 1.1
+  - The database is NOT changed.
+
+Files in this package (copy over the same names in the project folder):
+  Employee Management System\Branding.vb                    NEW
+  Employee Management System\Form_ReportFilter.vb           NEW
+  Employee Management System\Form_ManageReport.vb           changed
+  Employee Management System\Form_SecurityLogin.vb          changed
+  Employee Management System\Form_Main.vb                   changed
+  Employee Management System\My Project\AssemblyInfo.vb     changed
+  Employee Management System\Employee Management System.vbproj   changed (lists the 2 new files)
+
+STEP 1 - Back up
+  On the PC with the project (the shortcut points to
+  C:\Users\Admin\Desktop\Nutech Systems\Employee Management System\),
+  copy the whole "Employee Management System" folder to e.g. Employee Management System_BACKUP_2026-12-17.
+
+STEP 2 - Copy the files
+  Copy the "Employee Management System" folder from this zip onto
+  C:\Users\Admin\Desktop\Nutech Systems\Employee Management System\
+  and choose "Replace the files in the destination".
+
+STEP 3 - Build
+  Open "Employee Management System.sln" in Visual Studio.
+  Menu Build > Rebuild Solution. It must end with "Rebuild All: 1 succeeded".
+  (If Visual Studio says Guna.UI2 is missing: Project > Add Reference > Browse >
+   bin\Debug\Guna.UI2.dll. The old reference points to a Downloads folder.)
+
+STEP 4 - Add the logo and icon
+  In ...\Employee Management System\bin\Debug\Application_Images\ put:
+    company_logo.png   the Apollo logo (transparent background, about 230 x 125 px area)
+    company_icon.ico   optional, for the title bar and taskbar
+  If a file is missing, the old image stays. No rebuild needed to change them later.
+
+STEP 5 - Rename the desktop shortcut
+  Right-click "nutechprotectttt" > Rename > "Apollo Employee Management".
+
+STEP 6 - Check
+  Open the program: login shows the Apollo logo and name.
+  Reports > PEOPLE: ALL > pick 2 people > APPLY > ATTENDANCE REPORT:
+  only those 2 appear. Clear ticks > APPLY: everyone appears again.
+
+To undo: copy the backup folder back and rebuild.
+
+Printed reports (Crystal Reports): if the payroll, payslip or attendance printouts
+show a NUTECH name or logo in their header, that text lives inside the .rpt files.
+Open the .rpt in Visual Studio, click the header text and retype it.
