@@ -163,7 +163,17 @@
         GenerateAttendanceReport(dt_CutOffStart.Value.ToString, dt_CutOffEnd.Value.AddDays(1).ToString)
     End Sub
     '================ PEOPLE FILTER (added Dec 2026) ================
+    ' Rounded corners: the dark colour moves from the square background into the
+    ' rounded fill, and the background becomes see-through so the corners show the panel.
+    Private Sub RoundButton(ByVal b As Guna.UI2.WinForms.Guna2Button)
+        If b.BackColor <> Color.Transparent Then b.FillColor = b.BackColor
+        b.BackColor = Color.Transparent
+        b.BorderRadius = Branding.CornerRadius
+    End Sub
+
     Private Sub AddPeopleFilterButton()
+        RoundButton(btn_Generate)
+        RoundButton(Guna2Button1)
         ' Same look as the ATTENDANCE REPORT button, placed under it
         btn_Filter.Text = "PEOPLE: ALL"
         btn_Filter.Font = Guna2Button1.Font

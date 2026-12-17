@@ -1,55 +1,90 @@
-APOLLO SOLAR VENTURES INC. - Employee Management System update (Dec 2026)
+﻿APOLLO SOLAR VENTURES INC. - Employee Management System update (Dec 2026)
 =========================================================================
 What changes
   - Title bar, taskbar and login screen say APOLLO SOLAR VENTURES INC.
-  - Login logo and window icon load from image files (no rebuild to change them later)
+  - Apollo logo on the login screen (lined up with the picture on the right), Apollo icon on the window and taskbar
+    (they load from image files, so they can be changed later without rebuilding)
   - Reports screen: new "PEOPLE: ALL" button under ATTENDANCE REPORT.
     Pick a department, or tick specific people (e.g. Michael and Noel).
     Applies to both PAYROLL and ATTENDANCE REPORT. Nothing ticked = everyone, as before.
   - Program info: company and product now Apollo Solar Ventures Inc., version 1.1
-  - The database is NOT changed.
+  - Program file, desktop shortcut and taskbar use the Apollo icon (was a laptop icon)
+  - Printouts: Payroll Report shows the Apollo logo (was NUTECH); Attendance Report and
+    Payslip headings say APOLLO SOLAR VENTURES INC. (was NUTECH HARDWARE AND SOFTWARE SOLUTIONS)
+  - Main screen: profile photo is a round circle (was oval); the two icons beside it are sharp
+  - Soft 3 px rounded corners everywhere: buttons, text boxes, dropdowns, date boxes, tables,
+    report viewer, minimise/maximise/close and calendar icons, popups (Windows 11 window corners)
+  - Reports screen: the FROM / TO date boxes no longer run under the calendar button
+    (full date visible); calendar buttons have rounded tiles and complete icons
+  - ASVI colours: side menu shows the open page in gold (gold text, icon and bar on the left;
+    gold on mouse-over); dark buttons, calendar buttons and tick boxes are navy (#082B51);
+    text boxes get a gold outline when clicked; header bars and table headers are navy;
+    popup buttons (Camera, Browse, Register, Save) are navy with cream text and icons; light-blue
+    headings and lines are gold; red Cancel buttons stay red; window title bars (main window
+    and every popup) are dark navy instead of black
+  - Printouts: the outer frame of each report block has rounded corners
+    (the inner table lines stay straight; Crystal Reports can only curve boxes)
+  - Bug fixes found in testing (they were in the original program too):
+      * Sign-in crashed if the admin's employee record has no photo
+        ("Unable to cast DBNull to Byte[]"). Now shows a blank photo instead.
+      * The same crash when opening an employee with no photo.
+      * Edit Employee > SAVE would fail for an employee with no photo
+        (found by reading the code; fixed, not yet clicked through).
+  - The database is NOT changed. (Optional name fix: see the end of this file.)
 
-Files in this package (copy over the same names in the project folder):
-  Employee Management System\Branding.vb                    NEW
-  Employee Management System\Form_ReportFilter.vb           NEW
-  Employee Management System\Form_ManageReport.vb           changed
-  Employee Management System\Form_SecurityLogin.vb          changed
-  Employee Management System\Form_Main.vb                   changed
-  Employee Management System\My Project\AssemblyInfo.vb     changed
-  Employee Management System\Employee Management System.vbproj   changed (lists the 2 new files)
+Tested on a test PC with a test database and made-up staff (17 Dec 2026):
+  sign-in, dashboard, Employee, Departments, Position, Holiday, System Log.
+  NOT yet tested: Payroll and Reports screens (incl. the PEOPLE filter) - the test PC
+  has no Crystal Reports runtime. Test those on the office PC (STEP 4).
 
+
+EASY WAY - copy the ready-made program (no Visual Studio needed)
+-----------------------------------------------------------------
 STEP 1 - Back up
-  On the PC with the project (the shortcut points to
-  C:\Users\Admin\Desktop\Nutech Systems\Employee Management System\),
-  copy the whole "Employee Management System" folder to e.g. Employee Management System_BACKUP_2026-12-17.
+  Go to C:\Users\Admin\Desktop\Nutech Systems\Employee Management System\Employee Management System\bin\Debug\
+  Copy "Employee Management System.exe" to "Employee Management System_OLD.exe" (same folder).
 
-STEP 2 - Copy the files
-  Copy the "Employee Management System" folder from this zip onto
-  C:\Users\Admin\Desktop\Nutech Systems\Employee Management System\
-  and choose "Replace the files in the destination".
+STEP 2 - Copy
+  From the READY_TO_COPY folder, copy into that same bin\Debug folder:
+    Employee Management System.exe      (replace the old one)
+    Application_Images\company_logo.png
+    Application_Images\company_icon.ico
+    Application_Images\company_banner.png
+  Do NOT copy anything else. Keep the existing server_config.ini.
 
-STEP 3 - Build
-  Open "Employee Management System.sln" in Visual Studio.
-  Menu Build > Rebuild Solution. It must end with "Rebuild All: 1 succeeded".
+STEP 3 - Rename the desktop shortcut
+  Right-click "nutechprotectttt" > Rename > "Apollo Employee Management".
+
+STEP 4 - Check
+  Open the program: login shows the Apollo logo and name. Sign in.
+  Reports > PEOPLE: ALL > tick 2 people > APPLY > ATTENDANCE REPORT:
+  only those 2 appear. CLEAR TICKS > APPLY: everyone appears again.
+  Payroll screen opens and prints as before.
+
+To undo: delete the new .exe and rename "Employee Management System_OLD.exe" back.
+
+
+SOURCE WAY - only if the project is changed again in Visual Studio
+-------------------------------------------------------------------
+  Copy the "Employee Management System" folder from this package over the project folder
+  (back the project up first), open "Employee Management System.sln", Build > Rebuild Solution.
+  Files in this package:
+    Branding.vb, Form_ReportFilter.vb                                   NEW
+    Form_ManageReport.vb, Form_SecurityLogin.vb, Form_Main.vb           changed
+    Administrator.vb, Employee.vb, Form_EditEmployeeInformation.vb      changed (photo bug fixes)
+    My Project\AssemblyInfo.vb, Employee Management System.vbproj        changed
+    Attendance_Report.rpt, PayRoll_Report.rpt, PaySlip.rpt              changed (Apollo name/logo)
+    company_icon.ico                                                    NEW (program icon)
   (If Visual Studio says Guna.UI2 is missing: Project > Add Reference > Browse >
    bin\Debug\Guna.UI2.dll. The old reference points to a Downloads folder.)
 
-STEP 4 - Add the logo and icon
-  In ...\Employee Management System\bin\Debug\Application_Images\ put:
-    company_logo.png   the Apollo logo (transparent background, about 230 x 125 px area)
-    company_icon.ico   optional, for the title bar and taskbar
-  If a file is missing, the old image stays. No rebuild needed to change them later.
 
-STEP 5 - Rename the desktop shortcut
-  Right-click "nutechprotectttt" > Rename > "Apollo Employee Management".
+OPTIONAL - employees with no middle name show a BLANK name
+-----------------------------------------------------------
+  In the Employee list and search, anyone whose middle name is empty in the database
+  shows no name. The fix is ..\database\fix_blank_names.sql (changes 2 display procedures,
+  no data). Back up the database, then run it in SQL Server Management Studio.
 
-STEP 6 - Check
-  Open the program: login shows the Apollo logo and name.
-  Reports > PEOPLE: ALL > pick 2 people > APPLY > ATTENDANCE REPORT:
-  only those 2 appear. Clear ticks > APPLY: everyone appears again.
 
-To undo: copy the backup folder back and rebuild.
-
-Printed reports (Crystal Reports): if the payroll, payslip or attendance printouts
-show a NUTECH name or logo in their header, that text lives inside the .rpt files.
-Open the .rpt in Visual Studio, click the header text and retype it.
+Printed reports: the Apollo name and logo are built into the program (.rpt files inside the .exe),
+so nothing extra needs copying for the printouts.

@@ -11,10 +11,26 @@
 
         ' Apollo branding (logo file: Application_Images\company_logo.png)
         Me.Text = Branding.WindowTitle
+        Branding.StartAutoRounding()   ' soft 3 px corners on every screen and popup
         Branding.ApplyIcon(Me)
         Branding.ApplyLogo(Guna2PictureBox1)
-        Guna2HtmlLabel2.Text = "APOLLO SOLAR VENTURES INC.<br>SECURITY LOGIN"
-        Guna2HtmlLabel2.Height = 48
+        ' Keep a gap between the logo and the company name under it
+        Guna2PictureBox1.Location = New Point(12, 62)   ' top lines up with the picture on the right
+        Guna2PictureBox1.Size = New Size(231, 96)
+        ' Company name + SECURITY LOGIN in a plain label with room for both lines
+        ' (the old HTML label was too narrow and cut the top of the text off)
+        Guna2HtmlLabel2.Visible = False
+        Dim lb As New Label
+        lb.AutoSize = False
+        lb.BackColor = Color.Transparent
+        lb.ForeColor = Color.FromArgb(179, 186, 195)
+        lb.Font = New Font("Segoe UI", 11.0!, FontStyle.Regular)
+        lb.TextAlign = ContentAlignment.MiddleCenter
+        lb.Text = "APOLLO SOLAR VENTURES INC." & vbCrLf & "SECURITY LOGIN"
+        lb.Location = New Point(4, 170)
+        lb.Size = New Size(247, 54)
+        Guna2HtmlLabel2.Parent.Controls.Add(lb)
+        lb.BringToFront()
     End Sub
 
     

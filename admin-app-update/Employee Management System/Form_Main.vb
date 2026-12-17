@@ -33,13 +33,67 @@
     End Sub
 
 
+    ' Profile photo: a perfect circle (the designer box was 116 x 103, so it showed an oval),
+    ' and the two icons beside it at their real proportions (they were squeezed into 35 x 30).
+    Private Sub FixProfileArea()
+        pbox_EmployeeImage.Location = New Point(14, 14)
+        pbox_EmployeeImage.Size = New Size(104, 104)
+        pbox_EmployeeImage.SizeMode = PictureBoxSizeMode.StretchImage
+        If pbox_EmployeeImage.Image IsNot Nothing Then
+            pbox_EmployeeImage.Image = CropToSquare(pbox_EmployeeImage.Image)
+        End If
+
+        For Each b As Guna.UI2.WinForms.Guna2ImageButton In New Guna.UI2.WinForms.Guna2ImageButton() {btn_ComposeRequest, btn_Inbox}
+            b.Size = New Size(34, 34)
+            b.ImageSize = New Size(26, 26)
+        Next
+        btn_ComposeRequest.Location = New Point(144, 26)
+        btn_Inbox.Location = New Point(144, 72)
+        btn_Notification.Location = New Point(btn_Inbox.Right - 12, btn_Inbox.Top - 6)
+        btn_Notification.Size = New Size(20, 20)
+        btn_Notification.BringToFront()
+
+        ' Windows display scaling stretches width more than height after this runs,
+        ' so keep the photo square whenever its size changes.
+        RemoveHandler pbox_EmployeeImage.SizeChanged, AddressOf KeepPhotoRound
+        AddHandler pbox_EmployeeImage.SizeChanged, AddressOf KeepPhotoRound
+    End Sub
+
+    Private keepingRound As Boolean = False
+    Private Sub KeepPhotoRound(ByVal sender As Object, ByVal e As EventArgs)
+        If keepingRound Then Exit Sub
+        keepingRound = True
+        Dim side As Integer = Math.Min(pbox_EmployeeImage.Width, pbox_EmployeeImage.Height)
+        pbox_EmployeeImage.Size = New Size(side, side)
+        keepingRound = False
+    End Sub
+
+    Private Sub Form_Main_Shown(ByVal sender As Object, ByVal e As EventArgs) Handles Me.Shown
+        KeepPhotoRound(Nothing, EventArgs.Empty)
+    End Sub
+
+    ' Cuts the middle square out of a photo so a circle shows the face without stretching it.
+    Private Function CropToSquare(ByVal src As Image) As Image
+        Dim side As Integer = Math.Min(src.Width, src.Height)
+        If src.Width = src.Height Then Return src
+        Dim bmp As New Bitmap(side, side)
+        Using g As Graphics = Graphics.FromImage(bmp)
+            g.InterpolationMode = Drawing2D.InterpolationMode.HighQualityBicubic
+            g.DrawImage(src, New Rectangle(0, 0, side, side),
+                        New Rectangle((src.Width - side) \ 2, (src.Height - side) \ 2, side, side), GraphicsUnit.Pixel)
+        End Using
+        Return bmp
+    End Function
+
     Private Sub Form_Main_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
         CheckNotifications(btn_Notification)
 
         ' Apollo branding on the title bar and taskbar
         Me.Text = Branding.WindowTitle
+        Guna2HtmlLabel1.AutoSize = True   ' the old label was sized for the shorter title
         Guna2HtmlLabel1.Text = Branding.WindowTitle
         Branding.ApplyIcon(Me)
+        FixProfileArea()
 
         Me.StartPosition = FormStartPosition.WindowsDefaultLocation
         Me.Top = Screen.PrimaryScreen.Bounds.Top + ((Screen.PrimaryScreen.Bounds.Height * 0.03) / 2)

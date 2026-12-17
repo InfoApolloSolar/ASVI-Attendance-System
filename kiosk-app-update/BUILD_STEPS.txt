@@ -1,0 +1,25 @@
+APOLLO SOLAR VENTURES INC. - Attendance Monitoring System (tapping screen) update (Dec 2026)
+=========================================================================================
+What changes
+  - Apollo logo and "APOLLO SOLAR VENTURES INC." at the top of the left panel, above SCAN ID.
+    SCAN ID moved down under it. Nothing else changes: tapping, fingerprint and saving work as before.
+  - The logo loads from Application_Images\company_logo.png beside the program, so it can be
+    replaced later without rebuilding. If the file is missing, only the company name shows.
+
+EASY WAY (on the PC that runs the tapping screen)
+  1. Close the Attendance Monitoring System.
+  2. Open its folder: ...\Nutech Systems\Attendance Monitoring System\Attendance Monitoring System\bin\Debug
+  3. Rename "Attendance Monitoring System.exe" to "Attendance Monitoring System_OLD.exe" (your backup).
+  4. Copy from READY_TO_COPY into that folder:
+       Attendance Monitoring System.exe
+       the Application_Images folder (with company_logo.png)
+     Do NOT copy or change server_config.ini.
+  5. Start the program and tap a card as usual.
+  To undo: delete the new .exe and rename the _OLD one back.
+
+SOURCE WAY (Visual Studio)
+  Replace Form_Main.vb in the project with the one in "Attendance Monitoring System\" here, then Rebuild.
+
+Tested on the test PC (no fingerprint reader there, so it shows "Failed to initialize" at start;
+that message is only because of the missing reader). Screen opens, logo shows, a card tap still
+reaches the database and shows its result.
