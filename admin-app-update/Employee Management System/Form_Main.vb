@@ -62,6 +62,48 @@
         RemoveHandler pbox_Border.SizeChanged, AddressOf KeepPhotoRound
         AddHandler pbox_Border.SizeChanged, AddressOf KeepPhotoRound
         KeepPhotoRound(Nothing, EventArgs.Empty)
+        AddMenuBanner()
+    End Sub
+
+    ' Apollo banner at the bottom of the left menu (below SIGN OUT).
+    ' Loads Application_Images\company_banner.png; if the file is missing, nothing shows.
+    Private menuBanner As PictureBox
+    Private Sub AddMenuBanner()
+        Try
+            Dim file As String = IO.Path.Combine(Application.StartupPath, "Application_Images\company_banner.png")
+            If Not IO.File.Exists(file) OrElse menuBanner IsNot Nothing Then Exit Sub
+            menuBanner = New PictureBox
+            Using fs As New IO.FileStream(file, IO.FileMode.Open, IO.FileAccess.Read)
+                Using img As Image = Image.FromStream(fs)
+                    menuBanner.Image = New Bitmap(img)
+                End Using
+            End Using
+            menuBanner.SizeMode = PictureBoxSizeMode.Zoom
+            menuBanner.BackColor = Color.Transparent
+            panel_Menu.Controls.Add(menuBanner)
+            menuBanner.BringToFront()
+            AddHandler panel_Menu.SizeChanged, AddressOf PlaceMenuBanner
+            PlaceMenuBanner(Nothing, EventArgs.Empty)
+        Catch ex As Exception
+            ' a missing or broken picture must never stop the program
+        End Try
+    End Sub
+
+    Private Sub PlaceMenuBanner(ByVal sender As Object, ByVal e As EventArgs)
+        If menuBanner Is Nothing OrElse menuBanner.Image Is Nothing Then Exit Sub
+        Dim w As Integer = panel_Menu.ClientSize.Width - 20
+        Dim h As Integer = CInt(w * menuBanner.Image.Height / menuBanner.Image.Width)
+        menuBanner.Size = New Size(w, h)
+        menuBanner.Location = New Point(10, panel_Menu.ClientSize.Height - h - 12)
+        ' hide it if the window is so short that it would cover the SIGN OUT button
+        menuBanner.Visible = menuBanner.Top > btn_SignOut.Bottom + 6
+        Using p As New Drawing2D.GraphicsPath
+            Dim r As Integer = Branding.CornerRadius * 2
+            p.AddArc(0, 0, r, r, 180, 90) : p.AddArc(w - r, 0, r, r, 270, 90)
+            p.AddArc(w - r, h - r, r, r, 0, 90) : p.AddArc(0, h - r, r, r, 90, 90)
+            p.CloseFigure()
+            menuBanner.Region = New Region(p)
+        End Using
     End Sub
 
     Private keepingRound As Boolean = False
