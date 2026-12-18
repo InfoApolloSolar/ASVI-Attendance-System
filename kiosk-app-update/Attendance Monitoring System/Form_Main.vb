@@ -292,6 +292,9 @@ Public Class Form_Main
             panel_Main.Controls.Add(name)
             name.BringToFront()
 
+            Dim ico As String = System.IO.Path.Combine(Application.StartupPath, "Application_Images\company_icon.ico")
+            If System.IO.File.Exists(ico) Then Me.Icon = New Icon(ico)
+
             ' SCAN ID moves down under the logo (still well above the fingerprint picture)
             lb_Authentication.Location = New Point(lb_Authentication.Left, 186)
         Catch ex As Exception
