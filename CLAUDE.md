@@ -54,6 +54,15 @@ Why: n8n Cloud can't read Dahua's compressed body, needs https (many Dahua model
   - Correction: admin passwords are stored as unsalted SHA1 (`HASHBYTES`), not plain text; still sent in plain text.
   - 17 Dec (later): Crystal runtime 13 SP26 (32-bit) installed here; reports tested. Printouts rebranded (`.rpt` in the package, edited via RAS API; outer frames ~1 px rounded). UI: 3 px rounded corners and ASVI palette (navy #082B51 buttons/headers, gold #F6B719 highlights, dark navy title bars, cream text on popup buttons), all applied at runtime from `Branding.vb` by matching the original colours. Login logo moved down. Bernard approved the look.
 - [done, not yet installed] `kiosk-app-update/`: Attendance Monitoring System gets the Apollo logo + name above SCAN ID (`Form_Main.vb`, logo from `bin\Debug\Application_Images\company_logo.png`). Builds here with `/p:ReferencePath=` pointing at a folder holding the DPFP*.dll files (copied from the admin app's bin\Debug). No fingerprint reader on this PC, so only the screen and the card step were tested.
+- [done, tested with a fake device] `dahua-bridge/live/`: LIVE bridge (Node + mssql/msnodesqlv8 over ODBC, so no TCP is needed).
+  - Saves card+face taps only. Matches CardNo to RFID_Code: exact first, then hex, decimal, reversed-byte and Wiegand forms; the log says which form matched.
+  - Uses the event's own time. CHECK_TIMEIN → IN/OUT.
+  - Skips repeats under 60 s, taps older than the saved time out, and taps earlier than the saved time in.
+  - When the DB is down, taps go to `queue.jsonl` and are retried every 60 s.
+  - Status page on localhost:5679. `dryRun` flag, default true.
+  - `setup-login.js` makes the SQL login `dahua_bridge`: EXECUTE on the 3 procedures plus column-level SELECT only. The password is random and kept only in the git-ignored config.json.
+  - `fake-dahua.js` simulates taps.
+  - 18 Dec: all cases passed on the TEST DB (TEST-004's RFID set to 0012345678 for the hex tests). No Dahua device yet.
 
 ## Next steps
 1. Bernard: run the bridge test with the real Dahua device, upload `taps-log.csv` + `raw\` → check how Dahua reports CardNo and time vs `RFID_Code` in the DB.

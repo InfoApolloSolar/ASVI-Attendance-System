@@ -6,3 +6,8 @@ obj/
 .vs/
 READY_TO_COPY/
 OFFICE_UPDATE_USB/
+dahua-bridge/live/config.json
+dahua-bridge/live/queue.jsonl
+dahua-bridge/live/node_modules/
+dahua-bridge/live/raw/
+dahua-bridge/live/taps-log.csv

@@ -1,0 +1,20 @@
+{
+  "port": 5679,
+  "dryRun": true,
+  "db": {
+    "server": "localhost",
+    "database": "NUTECH_EMPLOYEE_DB",
+    "user": "",
+    "password": "",
+    "driver": ""
+  },
+  "utcOffsetHours": 8,
+  "minGapSeconds": 60,
+  "approvedTimeIn": "08:00",
+  "approvedTimeOut": "17:00",
+  "dayType": "REGULAR DAY",
+  "allowedDeviceIPs": [],
+  "statusPageLocalOnly": true,
+  "saveRawBodies": true,
+  "retrySeconds": 60
+}

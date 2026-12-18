@@ -1,0 +1,9 @@
+{
+  "name": "asvi-dahua-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dahua face terminal -> NUTECH_EMPLOYEE_DB attendance bridge (Apollo Solar Ventures Inc.)",
+  "main": "bridge.js",
+  "scripts": { "start": "node bridge.js", "test": "node selftest.js" },
+  "dependencies": { "mssql": "^12.0.0", "msnodesqlv8": "^6.3.1" }
+}
