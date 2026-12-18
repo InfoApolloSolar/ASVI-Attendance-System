@@ -57,6 +57,11 @@
         ' so keep the photo square whenever its size changes.
         RemoveHandler pbox_EmployeeImage.SizeChanged, AddressOf KeepPhotoRound
         AddHandler pbox_EmployeeImage.SizeChanged, AddressOf KeepPhotoRound
+        RemoveHandler pbox_EmployeeImage.LocationChanged, AddressOf KeepPhotoRound
+        AddHandler pbox_EmployeeImage.LocationChanged, AddressOf KeepPhotoRound
+        RemoveHandler pbox_Border.SizeChanged, AddressOf KeepPhotoRound
+        AddHandler pbox_Border.SizeChanged, AddressOf KeepPhotoRound
+        KeepPhotoRound(Nothing, EventArgs.Empty)
     End Sub
 
     Private keepingRound As Boolean = False
@@ -65,6 +70,11 @@
         keepingRound = True
         Dim side As Integer = Math.Min(pbox_EmployeeImage.Width, pbox_EmployeeImage.Height)
         pbox_EmployeeImage.Size = New Size(side, side)
+        ' The white ring behind the photo (pbox_Border) must also be a circle, centred on the photo
+        Dim ring As Integer = side + 8
+        pbox_Border.Size = New Size(ring, ring)
+        pbox_Border.Location = New Point(pbox_EmployeeImage.Left - 4, pbox_EmployeeImage.Top - 4)
+        pbox_Border.SendToBack()
         keepingRound = False
     End Sub
 
