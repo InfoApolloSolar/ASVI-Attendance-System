@@ -97,13 +97,6 @@
         menuBanner.Location = New Point(10, panel_Menu.ClientSize.Height - h - 12)
         ' hide it if the window is so short that it would cover the SIGN OUT button
         menuBanner.Visible = menuBanner.Top > btn_SignOut.Bottom + 6
-        Using p As New Drawing2D.GraphicsPath
-            Dim r As Integer = Branding.CornerRadius * 2
-            p.AddArc(0, 0, r, r, 180, 90) : p.AddArc(w - r, 0, r, r, 270, 90)
-            p.AddArc(w - r, h - r, r, r, 0, 90) : p.AddArc(0, h - r, r, r, 90, 90)
-            p.CloseFigure()
-            menuBanner.Region = New Region(p)
-        End Using
     End Sub
 
     Private keepingRound As Boolean = False
